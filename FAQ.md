@@ -6,6 +6,14 @@ To bring SLAC in alignment with the [Department of Energy’s Zero Trust Archite
 
 In this case, you will be directed to apply for a SLAC Computing Account. In the near future (1 to 2 months), SLAC IT plans to provide an IDentity Provider of Last Resort, which should make it much easier for DESC members to sign up to access SLAC Confluence and PubDB.
 
+## Can I use my NERSC credentials to do federated login at SLAC?
+
+No, NERSC credentials are not an acceptable federated identity.
+
+## I have credentials from more than one institution, can I use any of them to do federated login at SLAC?
+
+No, SLAC will only allow you to register one set of credentials.  Once you register those credentials with SLAC, you will need to continue using those same credentials any time you need to authenticate to access SLAC Confluence and/or PubDB. 
+
 ## Any additional resources?
 
 [SLAC Identity and Access Management webpage](https://it.slac.stanford.edu/projects/identity-and-access-management-iam)
