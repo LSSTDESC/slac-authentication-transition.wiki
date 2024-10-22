@@ -1,0 +1,31 @@
+## Managing a SLAC SSO (Single Sign On) Windows account
+
+* [SLAC’s Password Policy](https://slac.sharepoint.com/sites/SLACPolicies/Shared%20Documents/SLAC-only%20Policies/IT-071-ComputerSecurityPassword.pdf) indicates that accounts will be deactivated if there are no logins over 60 days.
+    * SLAC Unix and SLAC SSO (Windows) accounts are completely separate as are their passwords. 
+    * Logging into Confluence and PubDB will count as a Windows login. 
+    * Please attempt to log in at least once every 60 days, otherwise you will need to contact SLAC IT to get your account reactivated.
+
+### What to do if your Windows account is deactivated?
+
+The easiest path is to call SLAC IT Service Desk (650) 926-4357(HELP) open 7a - 6p Pacific Monday through Friday.  The Service Desk may require some identification to prove your identity.  Some options to prove your identity include:
+
+* SLAC ID badge or another form of picture ID
+    * You can request to schedule a Zoom with SLAC IT to show them your identification, rather than sending an image of your document.
+* Stanford email 
+* Listed non-SLAC email listed in peoplesoft portal
+    * This email is not necessarily the same as the email stored in the DESC membership database
+* DUO Push 
+    * this is the two-factor authentication application SLAC uses and should have been set up when you created your SLAC Windows SSO account Details, including the phone number you can call is on this page: ["Unlocking your SLAC account"](https://it.slac.stanford.edu/support/KB0010155#mcetoc_1gcp3t7e88)
+
+
+
+## How to obtain a SLAC SSO (Single Sign On) Windows Account
+
+If you already have a SLAC Unix account, you can create a Windows account by [visiting this link](https://oraweb.slac.stanford.edu/apex/slac/f?p=136:1::::::) and logging in using your SLAC Unix credentials.
+
+You may already have a windows account, and if so, the web page will display this message:
+_You already have SSO (windows) account_
+
+The Windows account creation process should walk you through setting up Duo for two-factor authentication.  
+
+Details about two-factor authentication at SLAC are available: https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173
