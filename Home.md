@@ -2,6 +2,8 @@
 
 SLAC is changing how we authenticate into web applications such as SLAC Confluence and PubDB.  Starting Thursday, October 31, 2024 at 6a Pacific, all will be required to used federated login to access SLAC Confluence and PubDB.
 
+Please see this [FAQ](https://github.com/LSSTDESC/slac-authentication-transition/wiki/FAQ) which attempts to cover common questions.
+
 ## External SLAC Crowd Accounts
 
 Most DESC members have an "External SLAC Crowd Account", which allows you to authenticate to access SLAC Confluence and PubDB.  These accounts do not grant access to SLAC computing resources.  "External SLAC Crowd Account" users will be transitioning to use federated login, meaning you will be using credentials you have with your home institution, or another institution that has granted you credentials already.
@@ -54,4 +56,4 @@ Once you have been assigned a SLAC username which would be created in Step 3, cl
 
 ## SLAC Computing Accounts
 
-DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have SLAC Unix accounts. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  If you have not received any information by Monday, October 28, 2024, please reach out on Slack #desc-help or email lsst-desc-help@slac.stanford.edu
+DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  If you have not received any information by Monday, October 28, 2024, please reach out on Slack #desc-help or email lsst-desc-help@slac.stanford.edu
