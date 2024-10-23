@@ -15,6 +15,43 @@ All DESC members with External SLAC Crowd Accounts will receive an invitation em
 
 **Once you receive the email invitation, please follow the instructions carefully.** If at any time you have questions, reach out on #desc-help or via email to lsst-desc-help@slac.stanford.edu. 
 
+### Detailed Instructions for handling the SLAC Invitation email
+
+#### Step 1
+
+Is a test to see if you have access to an "identity provider" which is acceptable to SLAC.  If you have a SLAC Computing account, you would use SLAC as your Identity Provider.  Most DESC members do *not* have a SLAC Computing account.  Instead, you should find an institution in the drop down list where you have an account. This will most likely be your home institution, but it could be another institution that you are associated with.
+
+Please note, it is very tedious to work with the drop-down menu of identity providers.  Try using the text search if possible. 
+
+* If you cannot find your institution, you will be directed to Step 3.  Please also inform DESC by sending email to lsst-desc-help@slac.stanford.edu or on Slack #desc-help. 
+* If you find your institution, select it, and try to log in with your institutional credentials.  
+    * If your login is successful, you will see a "Congratulations!" message on the web form.  
+    * Click the Continue button
+    * This will trigger an email from the SLAC Identity Portal to be sent to you with the subject: Invitation to join SLAC Identity Portal
+        * This email will include a web link that you should click to open another web form
+        * click Accept. After accepting the invitation:
+            * Click Review Terms and Conditions
+            * Click I Agree
+            * Click Submit
+
+Once you click Submit, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be guided to complete Step 2 (rename).
+
+The instructions for Step 2, are in the very first email you received, the SLAC Invitation with the subject: "Action needed to continue accessing SLAC resources"
+
+#### Step 2  Rename Confluence/Jira Username to Federated Username
+
+If you were successful in logging into your institution using your credentials, you will move on to Step 2 which is another link to a web form.  This web form will rename your SLAC Confluence username to match the username associated with whatever credentials you used to successfully perform the federated login you completed in Step 1.
+
+**If you get to this point - you are done!  No need to move on to Steps 3 or 4.**
+
+#### Step 3  Non-Federated Registration - **Only move on to this step if you were unable to successfully complete Steps 1 and 2.**
+
+If you were not able to find a federated login that is acceptable to SLAC, you will need to register for a SLAC Computing account.  There will be a web link in the first email you received that is used to initiate this process. 
+
+#### Step 4: Rename Confluence/Jira Username to SLAC Username  **Only Do this if you completed Step 3**
+
+Once you have been assigned a SLAC username which would be created in Step 3, click the link under Step 4 in your original SLAC Invitation email to use your Invitation ID to rename your old SLAC Confluence/Jira username to your new SLAC username
+
 ## SLAC Computing Accounts
 
 DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have SLAC Unix accounts. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  If you have not received any information by Monday, October 28, 2024, please reach out on Slack #desc-help or email lsst-desc-help@slac.stanford.edu
