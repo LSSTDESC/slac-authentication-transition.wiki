@@ -2,6 +2,10 @@
 
 To bring SLAC in alignment with the [Department of Energy’s Zero Trust Architecture](https://it.slac.stanford.edu/projects/zero-trust-architecture-initiative) initiative, SLAC is expediting efforts to augment the security of its Confluence, Jira, and other research-specific applications.
 
+## When will we be required to use federated login at SLAC?
+
+Starting at 6a Pacific, Thursday, October 31, 2024. 
+
 ## What if I do not have a SLAC-recognized federated identity?
 
 In this case, you will be directed to apply for a SLAC Computing Account (Step 3 in the SLAC invitation email). In the near future, SLAC IT plans to provide an IDentity Provider (IDP) of Last Resort, which should make it much easier for DESC members to sign up to access SLAC Confluence and PubDB.
