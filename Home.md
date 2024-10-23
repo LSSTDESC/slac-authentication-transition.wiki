@@ -6,7 +6,7 @@ SLAC is changing how we authenticate into web applications such as SLAC Confluen
 
 Most DESC members have an "External SLAC Crowd Account", which allows you to authenticate to access SLAC Confluence and PubDB.  These accounts do not grant access to SLAC computing resources.  "External SLAC Crowd Account" users will be transitioning to use federated login, meaning you will be using credentials you have with your home institution, or another institution that has granted you credentials already.
 
-All DESC members with External SLAC Crowd Accounts will receive an invitation email from SLAC IT which will walk you through the process of registering for federated login and link your identity at SLAC with your credentials at another institution.  SLAC IT will start sending out these email invitations as early as Wednesday, October 23, 2024. 
+All DESC members with External SLAC Crowd Accounts will receive an invitation email from SLAC IT which will walk you through the process of registering for federated login and link your identity at SLAC with your credentials at another institution.  SLAC IT will start sending out these email invitations as early as Wednesday, October 23, 2024. This email will guide you through a series of web forms to register with the new SLAC Identity Portal and associate your SLAC Crowd identity with an institutional federated identity that you have credentials to use. This could be your home institution or another institution where you have an account.
 
 **To reduce the chances of missing this email, please do the following:**
 * Whitelist the domain slac.stanford.edu in your email application
