@@ -44,6 +44,8 @@ The instructions for Step 2, are in the very first email you received, the SLAC 
 
 If you were successful in logging into your institution using your credentials, you will move on to Step 2 which is another link to a web form.  This web form will rename your SLAC Confluence username to match the username associated with whatever credentials you used to successfully perform the federated login you completed in Step 1.
 
+**This step requires that you know your external SLAC Crowd account username and password. ** If you do not, please reach out on #desc-help or lsst-desc-help@slac.stanford.edu.
+
 **If you get to this point - you are done!  No need to move on to Steps 3 or 4.**
 
 #### Step 3  Non-Federated Registration - **Only move on to this step if you were unable to successfully complete Steps 1 and 2.**
