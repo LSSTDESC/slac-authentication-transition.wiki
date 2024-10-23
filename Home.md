@@ -21,12 +21,12 @@ All DESC members with External SLAC Crowd Accounts will receive an invitation em
 
 #### Step 1
 
-Is a test to see if you have access to an "identity provider" which is acceptable to SLAC.  If you have a SLAC Computing account, you would use SLAC as your Identity Provider.  Most DESC members do *not* have a SLAC Computing account.  Instead, you should find an institution in the drop down list where you have an account. This will most likely be your home institution, but it could be another institution that you are associated with.
+Is a test to see if you have access to an "identity provider" which is acceptable to SLAC.  If you have a SLAC Computing account, you would use SLAC as your Identity Provider.  Most DESC members do *not* have a SLAC Computing account, they have external SLAC Crowd accounts and would not use SLAC as their identity provider.  Without a SLAC Computing account, you should find an institution in the drop down list where you have an account. See the textbox at the bottom of the page where it says "Enter Identity Provider Here". This institution will most likely be your home institution, but it could be another institution that you are associated with.
 
 Please note, it is very tedious to work with the drop-down menu of identity providers.  Try using the text search if possible. 
 
 * If you cannot find your institution, you will be directed to Step 3.  Please also inform DESC by sending email to lsst-desc-help@slac.stanford.edu or on Slack #desc-help. 
-* If you find your institution, select it, and try to log in with your institutional credentials.  
+* If you find your institution, select it, and try to log in with your institutional credentials.  **Use you institution username.**
     * If your login is successful, you will see a "Congratulations!" message on the web form.  
     * Click the Continue button
     * This will trigger an email from the SLAC Identity Portal to be sent to you with the subject: Invitation to join SLAC Identity Portal
