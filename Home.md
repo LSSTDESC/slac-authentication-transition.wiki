@@ -29,13 +29,20 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
 * If you find your institution, select it, and try to log in with your institutional credentials.  **Use you institution username.**
     * If your login is successful, you will see a "Congratulations!" message on the web form.  
     * Click the Continue button
-    * This will trigger an email from the SLAC Identity Portal to be sent to you with the subject: **Invitation to join SLAC Identity Portal**
-        * This email will include a web link that you should click to open another web form
-            * **Please note - this link expires when it is clicked, you can only visit this link once.  You must complete all of the following steps, through clicking the "Submit" button.  Otherwise, the process is aborted and we have to ask SLAC IT to reset your SLAC Identity Portal registration.** 
-        * click Accept, then continue and agree to the SLAC "Terms and Conditions" by doing the following:
-            * Click Review Terms and Conditions
-            * Click I Agree
-            * Click Submit
+
+Once you click the Continue button, an email from the SLAC Identity Portal will be sent to you with the subject: **Invitation to join SLAC Identity Portal**
+
+This email will include a web link that you should click to open another web form
+
+**Please note - this link expires when it is clicked, you can only visit this link once.**  
+
+**You must complete all of the following steps, through clicking the "Submit" button.  Otherwise, the process is aborted and we have to ask SLAC IT to reset your SLAC Identity Portal registration.** 
+
+* click Accept, then continue and agree to the SLAC "Terms and Conditions" by doing the following:
+    * Click "Review Terms and Conditions"   
+    * Click "I Agree"
+    * Click "Submit"
+
 When you have completed this step successfully you should see (if you do not see this screen, something has gone wrong):
 <img src="https://github.com/user-attachments/assets/ff7aa443-6054-480b-b603-25a048d3eb6f" width=50%>
 
