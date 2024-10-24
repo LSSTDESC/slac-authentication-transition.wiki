@@ -26,6 +26,13 @@ SLAC IT is developing a procedure to manage updating your credentials for SLAC f
 
 SLAC is not in a position to guide you through the process of registering your institution, but we invite you to refer to the [Research and Education FEDerations (REFEDS)](https://refeds.org/federations) website which lists the Federation contacts for many jurisdictions around the world. 
 
+## I have a SLAC Unix account - why can't I just use that, why do I need a SLAC Windows Single Sign On (SSO) Account?
+
+While most DESC members currently have "external SLAC Crowd accounts" and are transitioning to use federated identity authentication to log into SLAC web applications, some DESC members have SLAC Unix accounts.  If you do not know if you have a SLAC Unix account, then you probably do not.
+
+For those of you who have SLAC Unix accounts:
+SLAC is in transition.  The SLAC Unix and Windows accounts are completely separate. SLAC Unix accounts will ultimately be removed and those of us with authorization to use SLAC computing resources will use the SLAC (Windows) SSO accounts to access all SLAC resources.  One of the steps to that end includes this transition to require SLAC Windows SSO accounts to access SLAC web applications like SLAC Confluence and PubDB.
+
 ## Anything I can do to help with during this transition?
 
 Thanks for asking!  There are a number of things you can do:
