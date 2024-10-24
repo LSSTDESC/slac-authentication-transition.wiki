@@ -36,8 +36,10 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
             * Click Review Terms and Conditions
             * Click I Agree
             * Click Submit
+When you have completed this step successfully you should see (if you do not see this screen, something has gone wrong):
+<img src="https://github.com/user-attachments/assets/ff7aa443-6054-480b-b603-25a048d3eb6f" width=50%>
 
-Once you click Submit, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be guided to complete Step 2 (rename).
+Once you click Submit and see the "Thank you for accepting the invitation" message, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be guided to complete Step 2 (rename).
 
 The instructions for Step 2, are in the very first email you received, the SLAC Invitation with the subject: "Action needed to continue accessing SLAC resources"
 
