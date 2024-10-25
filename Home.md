@@ -10,7 +10,7 @@ Most DESC members have an "External SLAC Crowd Account", which allows you to aut
 
 DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account and/or a SLAC Windows Single Sign On (SSO) account.
 
-If you have a SLAC Unix and/or Windows account, please see the section below for [SLAC Computing Accounts](https://github.com/LSSTDESC/slac-authentication-transition/wiki#SLAC-Computing-Accounts).
+If you have a SLAC Unix and/or Windows account, please see this page for [SLAC Computing Accounts](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)).
 
 
 ## External SLAC Crowd Accounts
@@ -74,19 +74,5 @@ If you were not able to find a federated login that is acceptable to SLAC, you w
 #### Step 4: Rename Confluence/Jira Username to SLAC Username  **Only Do this if you completed Step 3**
 
 Once you have been assigned a SLAC username which would be created in Step 3, click the link under Step 4 in your original SLAC Invitation email to use your Invitation ID to rename your old SLAC Confluence/Jira username to your new SLAC username
-
-## SLAC Computing Accounts
-
-DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  If you have not received any information by Monday, October 28, 2024, please reach out on Slack #desc-help or email lsst-desc-help@slac.stanford.edu
-
-### How to log into SLAC web applications using Federated Identity
-
-When you visit a SLAC web application such as SLAC Confluence and click "Log in", you will see a login screen:
-<img src="https://github.com/user-attachments/assets/aff40d5c-1cca-4b8c-853b-568d6ceea491" width=50%>
-
-Click "Federated Identity"
-
-On the next screen, click on "SLAC Login" and log in using your SLAC Windows SSO credentials.
-<img src="https://github.com/user-attachments/assets/552b59eb-07fb-4527-906b-b694aa98ed9f" width=50%>
 
 
