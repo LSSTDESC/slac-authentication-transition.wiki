@@ -1,20 +1,25 @@
 DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  If you have not received any information by Monday, October 28, 2024, please reach out on Slack #desc-help or email lsst-desc-help@slac.stanford.edu
 
-### Steps to take
+### Determine what types of SLAC Accounts You Currently Have
 
-Some DESC members have both an external SLAC Crowd account AND a SLAC Unix or Windows SSO account.  If
+If you are uncertain whether you have an external SLAC Crowd account, a SLAC Unix account and/or a SLAC Windows account, please check [this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing) to determine what types of account(s) you have.
 
-For Users that only have an External Crowd account that never logged in to Confluence using their SLAC Windows/SSO or Unix account the best option is to do the rename process.
-Follow Step 1 and Use the SLAC log in button and log in with your SLAC Windows/SSO account
-If they only have a Unix Account they will need to follow the steps to get a Windows/SSO account by following this link: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
-Then Follow Step 2 and do the rename
+_**Please note - this spreadsheet is not being updated in real-time, this is a snapshot of the situation as of 21 October 2024. This sheet is really only meant for those people who have SLAC Computing Account and have not taken any steps to update their SLAC account.**_
 
-All of the Confluence History for the user will be preserved. 
+**If you see Cyber checked off in your entry** - you need to complete SLAC CyberSecurity Training before you can proceed.
 
-They will then login to Confluence using the SLAC Windows/SSO account from then on.
+### You have only a SLAC Unix account
+
+If your entry on [this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing) shows a checkmark **only** for Unix and not Crowd, Windows and/or Cyber, you can proceed with these instructions.
+<img src="https://github.com/user-attachments/assets/b5bc0b48-f81b-4926-a9b6-31f0c71ef1b6" width=50%>
+
+* Create a SLAC Windows account by visiting this site: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
+* Log in with your SLAC Unix credentials
+* click "Create SSO Account"
+* Wait an hour for all the SLAC systems to be updated with your Windows credentials 
+* Test logging into SLAC Confluence using ["Federated Identity"](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-federated-identity)
 
 
-If they already have an account in Crowd with their Unix or Windows/SSO account they will get an error on the rename attempt and a ticket will have to be opened to merge their accounts. Email [apps-admin@slac.stanford.edu](mailto:apps-admin@slac.stanford.edu) with both account names.
 
 ### How to log into SLAC web applications using Federated Identity
 
