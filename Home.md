@@ -46,6 +46,8 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
     * If your login is successful, you will see a "Congratulations!" message on the web form.  
     * Click the Continue button
 
+**If your institution appears in the list of identity providers, but encounter an error during Step 1 and/or Step 2, please reach out on Slack #desc-help or lsst-desc-help@slac.stanford.edu and do not proceed to Step 3** It is possible the problem is due to your federated institution's identity provider - [see here](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions). 
+
 Once you click the Continue button, an email from the SLAC Identity Portal will be sent to you with the subject: **Invitation to join SLAC Identity Portal**
 
 This email will include a web link that you should click to open another web form
