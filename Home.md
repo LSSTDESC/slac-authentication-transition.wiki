@@ -5,7 +5,7 @@ SLAC is changing how we authenticate into web applications such as SLAC Confluen
 ## NEWS  
 
 **For all those with an External SLAC Crowd account and have received an invitation from SLAC IT:**
-Even if you are associated with a Federated Institution - we have documented problems that require working with your local IT department before you can complete the invitation process.  A deeper dive into the problem and a list of institutions with known issues [available here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Federated-Institutions)
+Even if you are associated with a Federated Institution - we have documented problems that require working with your local IT department before you can complete the invitation process.  A deeper dive into the problem and a list of institutions with known issues [available here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions)
 
 ## FAQ
 
