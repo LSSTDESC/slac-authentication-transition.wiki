@@ -2,6 +2,13 @@
 
 SLAC is changing how we authenticate into web applications such as SLAC Confluence and PubDB.  Starting Thursday, October 31, 2024 at 6a Pacific, all will be required to used federated login to access SLAC Confluence and PubDB.
 
+## NEWS  
+
+**For all those with an External SLAC Crowd account and have received an invitation from SLAC IT:**
+Even if you are associated with a Federated Institution - we have documented problems that require working with your local IT department before you can complete the invitation process.  A deeper dive into the problem and a list of institutions with known issues available here.  
+
+## FAQ
+
 Please see this [FAQ](https://github.com/LSSTDESC/slac-authentication-transition/wiki/FAQ) which attempts to cover common questions.
 
 ## Types of Accounts to Access SLAC Resources
