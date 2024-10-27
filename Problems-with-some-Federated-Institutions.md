@@ -3,20 +3,17 @@ In some cases, we are finding that SLAC-recognized federated institutions are no
 
 When an institution is a "federated institution" it means they agreed to a worldwide standard for identity providers.  This is governed by an organization called REFEDs and specifically we are talking about the category of federated institutions that fall under "[Research and Scholarship](https://refeds.org/category/research-and-scholarship)"  
 
-The metadata should include the following attributes:
-
-```
-Attributes
-ENV_OIS_AFFILIATION: 
-ENV_OIS_AFFILIATION_DESCOPED: 
-ENV_OIS_DISPLAYNAME: 
-ENV_OIS_EPPN: 
-ENV_OIS_MAIL: 
-ENV_OIS_NAME_FAMILY:
-ENV_OIS_NAME_GIVEN: 
-ENV_OIS_SORID: 
-unscoped-affiliation:
-```
+The [R&S](https://refeds.org/category/research-and-scholarship) attributes are:
+1) eduPersonPrincipalName (the federated username which is a security principal of the form username@domain)
+2) email address
+3) first name (given name) and last name (surname) OR a displayName containing the full name
+The attributes received by SLAC are:
+1) eduPersonPrincipalName="heather@slac.stanford.edu;heather@slac.stanford.edu"  (ePPN has multiple values, must be single value)
+2) mail="heather@slac.stanford.edu"
+3) givenName="Heather Maria"
+4) familyName="Kelly"
+5) displayName="(null)"
+6) Identity Provider entityID="urn:mace:incommon:stanford.edu"
 
 ## My Federated Institution Is not 
 
