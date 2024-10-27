@@ -24,10 +24,12 @@ SLAC IT has suggested we need DESC members who are using their credentials at a 
 
 ## List of Institutions suspected of not provided the full set of required attributes
 
-University of Oxford
+
 
 ## List of Institutions that are not providing the full set of required attributes
 
 Newcastle
+
+University of Oxford
 
 University of Portsmouth
