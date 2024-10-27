@@ -20,7 +20,7 @@ unscoped-affiliation:
 
 ## My Federated Institution Is not 
 
-SLAC IT has suggested we need DESC members who are using their credentials at a SLAC-recognized federated institution that is not providing the full set of attributes as described above, should reach out to their local IT department and request to be put in contact with the people who maintain their "Identity Provider".  Here is an [example draft email](https://docs.google.com/document/d/108IwcaeQjgrGGivSm2NZPUFPy9N5bh0CriEARpYfNyk/edit?usp=sharing) you could use to reach out to your IT department.  It is also highly recommended that where there are multiple DESC members at the same federated institution with these problems, should work together to reach out to their local IT departments.
+SLAC IT has suggested we need DESC members who are using their credentials at a SLAC-recognized federated institution that is not providing the full set of attributes as described above, should reach out to their local IT department and request to be put in contact with the people who maintain their "Identity Provider".  It is also highly recommended that where there are multiple DESC members at the same federated institution with these problems, they should work together to reach out to their local IT departments.
 
 ## List of Institutions suspected of not provided the full set of required attributes
 
