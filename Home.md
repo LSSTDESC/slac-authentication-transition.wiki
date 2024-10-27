@@ -53,7 +53,7 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
     * If your login is successful, you will see a "Congratulations!" message on the web form.  
         * Click the Continue button
     * If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message, following by an example email to send to your institution's IT department.
-    <img src="https://github.com/user-attachments/assets/ed7c852e-aa0f-472a-8a97-4ffe10079ffa" width=50%>
+    <img src="https://github.com/user-attachments/assets/ed7c852e-aa0f-472a-8a97-4ffe10079ffa" width=70%>
 
 **While we believe the improved error handling in the SLAC IT invitation process will help identify all error conditions, it is possible there will be other problems completing the invitation process that we have not yet accounted for. If your institution appears in the list of identity providers and are able to log in with your credentials, but still encounter an error during Step 1 and/or Step 2, please reach out on Slack #desc-help or lsst-desc-help@slac.stanford.edu and do not proceed to Step 3** It is possible the problem is due to your federated institution's identity provider - [see here](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions). 
 
