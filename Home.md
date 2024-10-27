@@ -5,7 +5,14 @@ SLAC is changing how we authenticate into web applications such as SLAC Confluen
 ## NEWS  
 
 **For all those with an External SLAC Crowd account and have received an invitation from SLAC IT:**
-Even if you are associated with a Federated Institution - we have documented problems that require working with your local IT department before you can complete the invitation process.  A deeper dive into the problem and a list of institutions with known issues [available here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions)
+
+**27 Oct 2024** If you have already experienced problems completing the SLAC IT invitation process, SLAC IT has updated the associated web forms to provide detailed information when your SLAC-recognized federated institution fails to provide the full set of attributes required to authenticate with SLAC web applications such as SLAC Confluence. Please review the updated instructions below. If you have already experienced trouble with the invitation, please try again to obtain useful information about next steps.  If you have not yet completed the invitation process at all, please go ahead and proceed.  In all cases, if you receive an error, please continue to inform us on Slack #desc-help or lsst-desc-help@slac.stanford.edu
+
+**25 Oct 2024** Even if you are associated with a Federated Institution - we have documented problems that require working with your local IT department before you can complete the invitation process.  A deeper dive into the problem and a list of institutions with known issues [available here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions)
+
+**For those with SLAC Computing accounts**
+ 
+**27 Oct 2024** I will be addressing your specific next steps as quickly as possible.
 
 ## FAQ
 
@@ -24,7 +31,7 @@ If you have a SLAC Unix and/or Windows account, please see this page for [SLAC C
 
 "External SLAC Crowd Account" users will be transitioning to use federated login, meaning you will be using credentials you have with your home institution, or another institution that has granted you credentials already.
 
-All DESC members with External SLAC Crowd Accounts will receive an invitation email from SLAC IT which will walk you through the process of registering for federated login and link your identity at SLAC with your credentials at another institution.  SLAC IT will start sending out these email invitations as early as Wednesday, October 23, 2024. This email will guide you through a series of web forms to register with the new SLAC Identity Portal and associate your SLAC Crowd identity with an institutional federated identity that you have credentials to use. This could be your home institution or another institution where you have an account.
+All DESC members with External SLAC Crowd Accounts should have received an invitation email from SLAC IT which will walk you through the process of registering for federated login and link your identity at SLAC with your credentials at another institution.  This email will guide you through a series of web forms to register with the new SLAC Identity Portal and associate your SLAC Crowd identity with an institutional federated identity that you have credentials to use. This could be your home institution or another institution where you have an account.
 
 **To reduce the chances of missing this email, please do the following:**
 * Whitelist the domain slac.stanford.edu in your email application
@@ -44,11 +51,14 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
 * If you cannot find your institution, you will be directed to Step 3.  Please also inform DESC by sending email to lsst-desc-help@slac.stanford.edu or on Slack #desc-help. 
 * If you find your institution, select it, and try to log in with your institutional credentials.  **Use you institution username.**
     * If your login is successful, you will see a "Congratulations!" message on the web form.  
-    * Click the Continue button
+        * Click the Continue button
+    * If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message, following by an example email to send to your institution's IT department.
+    <img src="https://github.com/user-attachments/assets/ed7c852e-aa0f-472a-8a97-4ffe10079ffa" width=50%>
 
-**If your institution appears in the list of identity providers, but encounter an error during Step 1 and/or Step 2, please reach out on Slack #desc-help or lsst-desc-help@slac.stanford.edu and do not proceed to Step 3** It is possible the problem is due to your federated institution's identity provider - [see here](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions). 
+**While we believe the improved error handling in the SLAC IT invitation process will help identify all error conditions, it is possible there will be other problems completing the invitation process that we have not yet accounted for. If your institution appears in the list of identity providers and are able to log in with your credentials, but still encounter an error during Step 1 and/or Step 2, please reach out on Slack #desc-help or lsst-desc-help@slac.stanford.edu and do not proceed to Step 3** It is possible the problem is due to your federated institution's identity provider - [see here](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions). 
 
-Once you click the Continue button, an email from the SLAC Identity Portal will be sent to you with the subject: **Invitation to join SLAC Identity Portal**
+**If you do not receive an error when logging into your SLAC-recognized federated institution** and you click Continue:
+an email from the SLAC Identity Portal will be sent to you with the subject: **Invitation to join SLAC Identity Portal**
 
 This email will include a web link that you should click to open another web form
 
