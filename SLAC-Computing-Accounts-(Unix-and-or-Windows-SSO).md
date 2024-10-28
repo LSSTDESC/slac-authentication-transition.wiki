@@ -1,4 +1,4 @@
-DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  If you have not received any information by Monday, October 28, 2024, please reach out on Slack #desc-help or email lsst-desc-help@slac.stanford.edu
+DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  
 
 ### Determine what types of SLAC Accounts You Currently Have
 
@@ -30,3 +30,18 @@ Click "Federated Identity"
 
 On the next screen, click on "SLAC Login" and log in using your SLAC Windows SSO credentials.
 <img src="https://github.com/user-attachments/assets/552b59eb-07fb-4527-906b-b694aa98ed9f" width=50%>
+
+
+### How to complete the annual SLAC CyberSecurity Training
+
+* Visit: https://slactraining.csod.com/
+    * Click on forgot password and provide your SLAC username. The system will send you an email with a temporary password - just for the training.  This is not a password you will use anywhere else, including in Confluence.  But you should also save this password, because you will need it next year to complete the Cybersecurity training in 2025 🙂
+* Once you have the training password, go back to: https://slactraining.csod.com/
+    * enter your SLAC System ID as the username and provide the temporary password.
+    * Complete CS100.
+
+
+Once that is done, SLAC's training documentation states:
+_Your training completion should automatically post to your SLAC training record within 2 hours. If it does not, email a copy of your certificate to [slac-training@slac.stanford.edu](mailto:slac-training@slac.stanford.edu) to receive course credit._
+
+When SLAC accepts your course credit, they should re-enable your account.  You will likely need to reset your password.
