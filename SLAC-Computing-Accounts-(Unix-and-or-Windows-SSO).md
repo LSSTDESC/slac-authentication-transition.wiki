@@ -21,7 +21,7 @@ If your entry on [this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_g
 
 
 
-### How to log into SLAC web applications using Federated Identity
+### How to log into SLAC web applications using your SLAC Federated Identity
 
 When you visit a SLAC web application such as the [DESC space in SLAC Confluence](https://confluence.slac.stanford.edu/display/LSSTDESC/Home) and click "Log in", you will see a login screen:
 <img src="https://github.com/user-attachments/assets/aff40d5c-1cca-4b8c-853b-568d6ceea491" width=50%>
