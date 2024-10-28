@@ -15,6 +15,8 @@ SLAC IT has suggested we need DESC members who are using their credentials at a 
 
 Newcastle
 
+Texas A&M University
+
 University of Oxford
 
 University of Portsmouth
