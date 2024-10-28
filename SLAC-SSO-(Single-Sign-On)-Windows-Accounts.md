@@ -28,3 +28,5 @@ You may already have a windows account, and if so, the web page will display thi
 Otherwise, you can click "Create SSO Account"
 
 It is not yet clear to me what happens next.  You may receive an email asking you to set up your password.  It will also be necessary to set up two-factor authentication. Details about two-factor authentication at SLAC are available: https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173
+
+If you get stuck in this process you should call SLAC IT:+1 650-926-4357 Monday - Friday 7a - 6p Pacific
