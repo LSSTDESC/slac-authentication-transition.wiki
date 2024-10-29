@@ -1,25 +1,26 @@
 DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  
 
-### Determine what types of SLAC Accounts You Currently Have
-
-If you are uncertain whether you have an external SLAC Crowd account, a SLAC Unix account and/or a SLAC Windows account, please check [this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing) to determine what types of account(s) you have.
-
-_**Please note - this spreadsheet is not being updated in real-time, this is a snapshot of the situation as of 21 October 2024. This sheet is really only meant for those people who have SLAC Computing Account and have not taken any steps to update their SLAC account.**_
-
-**If you see Cyber checked off in your entry** - you need to complete [SLAC CyberSecurity Training](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-complete-the-annual-slac-cybersecurity-training) before you can proceed.
-
 ### You have only a SLAC Unix account
 
-If your entry on [this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing) shows a checkmark **only** for Unix and not Crowd, Windows and/or Cyber, you can proceed with these instructions.
-<img src="https://github.com/user-attachments/assets/b5bc0b48-f81b-4926-a9b6-31f0c71ef1b6" width=50%>
+If you have been reminded that you have only a SLAC Unix account, you can proceed with these instructions
 
 * Create a SLAC Windows account by visiting this site: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
-* Log in with your SLAC Unix credentials
-* click "Create SSO Account"
+    * Log in with your SLAC Unix credentials
+    * You may already have a windows account (I make mistakes!), and if so, the web page will display this message:
+<img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=50%>
+
+Otherwise, you can click "Create SSO Account" 
+
+* If SLAC has a valid email on file for you, you will receive an email with a link to create your Windows password with subject: [ACTION] SLAC Account - Password Onboarding or Reset"
+    * We have reports that SLAC is sending out two emails with links to set your Windows password, only one of those emails will work
+        Use the link that has **identity** and NOT **identity-dev** in the URL.
+    * **Setting this password only impacts your SLAC Windows account NOT your SLAC Unix account**, the passwords on those two accounts are completely separate and must be maintained separately.
+     * If you do not receive an email with ~30 minutes, it likely means SLAC does not have a valid email address on file for you.  Remember, the email SLAC has on file is completely separate from the DESC Member database. 
+        * Call SLAC IT Mon - Fri 7a - 6p Pacific +1 650926-4357 and explain you are trying to set up your password for your new SLAC Windows account.
 * Wait an hour for all the SLAC systems to be updated with your Windows credentials 
 * Test logging into SLAC Confluence using ["Federated Identity"](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-federated-identity)
-
-
+* The first time you log in via federated identity, you will likely be prompted to set up Duo two-factor authentication.  Details about two-factor authentication at SLAC are available: https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173
+ 
 
 ### How to log into SLAC web applications using your SLAC Federated Identity
 
