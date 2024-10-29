@@ -4,7 +4,7 @@ To bring SLAC in alignment with the [Department of Energy’s Zero Trust Archite
 
 ## When will we be required to use federated login at SLAC?
 
-Starting at 6a Pacific, Thursday, October 31, 2024. 
+Starting at 6a Pacific, Monday, November 4, 2024. 
 
 ## What if I do not have a SLAC-recognized federated identity?
 
