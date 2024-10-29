@@ -9,15 +9,19 @@ If you have been reminded that you have only a SLAC Unix account, you can procee
     * You may already have a windows account (I make mistakes!), and if so, the web page will display this message:
 <img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=50%>
         
-    If SLAC reports you already have a Windows account, please call SLAC IT to reset your password Mon - Fri 7a - 6p Pacific +1 650 926 4357
-    Otherwise, you can click "Create SSO Account" 
+If SLAC reports you already have a Windows account, please call SLAC IT to reset your password Mon - Fri 7a - 6p Pacific +1 650 926 4357
+
+Otherwise, you can click "Create SSO Account" 
 
 * If SLAC has a valid email on file for you, you will receive an email with a link to create your Windows password with subject: [ACTION] SLAC Account - Password Onboarding or Reset"
     * We have reports that SLAC is sending out two emails with links to set your Windows password, only one of those emails will work
-        Use the link that has **identity** and NOT **identity-dev** in the URL.
-    * **Setting this password only impacts your SLAC Windows account NOT your SLAC Unix account**, the passwords on those two accounts are completely separate and must be maintained separately.
-     * If you do not receive an email with ~30 minutes, it likely means SLAC does not have a valid email address on file for you.  Remember, the email SLAC has on file is completely separate from the DESC Member database. 
-        * Call SLAC IT Mon - Fri 7a - 6p Pacific +1 650 926 4357 and explain you are trying to set up your password for your new SLAC Windows account.
+        Use the link that has **identity** and NOT **identity-dev** in the URL.  Here is a screenshot of the two emails you may receive:
+
+<img src="https://github.com/user-attachments/assets/2de10c86-d9aa-4820-bf52-98d0faf885f0" width=50%>
+
+* **Setting this password only impacts your SLAC Windows account NOT your SLAC Unix account**, the passwords on those two accounts are completely separate and must be maintained separately.
+* If you do not receive an email with ~30 minutes, it likely means SLAC does not have a valid email address on file for you.  Remember, the email SLAC has on file is completely separate from the DESC Member database. 
+    * Call SLAC IT Mon - Fri 7a - 6p Pacific +1 650 926 4357 and explain you are trying to set up your password for your new SLAC Windows account.
 * Wait an hour for all the SLAC systems to be updated with your Windows credentials 
 * Test logging into SLAC Confluence using ["Federated Identity"](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-federated-identity)
 * The first time you log in via federated identity, you will likely be prompted to set up Duo two-factor authentication.  Details about two-factor authentication at SLAC are available: https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173
