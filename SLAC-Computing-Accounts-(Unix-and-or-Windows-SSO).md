@@ -7,7 +7,7 @@ If you have been reminded that you have only a SLAC Unix account, you can procee
 * Create a SLAC Windows account by visiting this site: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
     * Log in with your SLAC Unix credentials
     * You may already have a windows account (I make mistakes!), and if so, the web page will display this message:
-<img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=50%>
+<img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=75%>
         
 If SLAC reports you already have a Windows account, please call SLAC IT to reset your password Mon - Fri 7a - 6p Pacific +1 650 926 4357
 
@@ -16,8 +16,7 @@ Otherwise, you can click "Create SSO Account"
 * If SLAC has a valid email on file for you, you will receive an email with a link to create your Windows password with subject: [ACTION] SLAC Account - Password Onboarding or Reset"
     * We have reports that SLAC is sending out two emails with links to set your Windows password, only one of those emails will work
         Use the link that has **identity** and NOT **identity-dev** in the URL.  Here is a screenshot of the two emails you may receive:
-
-<img src="https://github.com/user-attachments/assets/2de10c86-d9aa-4820-bf52-98d0faf885f0" width=50%>
+<img src="https://github.com/user-attachments/assets/67998e13-3597-47c4-ad17-fb76b29f2afc" width=60%>
 
 * **Setting this password only impacts your SLAC Windows account NOT your SLAC Unix account**, the passwords on those two accounts are completely separate and must be maintained separately.
 * If you do not receive an email with ~30 minutes, it likely means SLAC does not have a valid email address on file for you.  Remember, the email SLAC has on file is completely separate from the DESC Member database. 
