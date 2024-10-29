@@ -6,7 +6,7 @@ If you are uncertain whether you have an external SLAC Crowd account, a SLAC Uni
 
 _**Please note - this spreadsheet is not being updated in real-time, this is a snapshot of the situation as of 21 October 2024. This sheet is really only meant for those people who have SLAC Computing Account and have not taken any steps to update their SLAC account.**_
 
-**If you see Cyber checked off in your entry** - you need to complete SLAC CyberSecurity Training before you can proceed.
+**If you see Cyber checked off in your entry** - you need to complete [SLAC CyberSecurity Training](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-complete-the-annual-slac-cybersecurity-training) before you can proceed.
 
 ### You have only a SLAC Unix account
 
