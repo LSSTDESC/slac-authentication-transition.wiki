@@ -1,4 +1,4 @@
-DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  
+DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  Once you have prepared for the SLAC move to authenticate with federated identity, you will have two accounts with the same username - one Unix account and one Windows account.  [Details about managing a SLAC Windows SSO account are available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-SSO-(Single-Sign-On)-Windows-Accounts). 
 
 ### You have only a SLAC Unix account
 
