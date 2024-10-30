@@ -97,3 +97,17 @@ If you were not able to find a federated login that is acceptable to SLAC, you w
 Once you have been assigned a SLAC username which would be created in Step 3, click the link under Step 4 in your original SLAC Invitation email to use your Invitation ID to rename your old SLAC Confluence/Jira username to your new SLAC username
 
 
+### Logging into SLAC Confluence using your Federated Identity
+
+**If you are a SLAC Computing account holder - [please see these instructions instead](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-your-slac-federated-identity).**
+
+Once you complete the invitation process, you should test logging into SLAC Confluence and PubDB using your federated identity credentials.
+
+When you visit a SLAC web application such as the [DESC space in SLAC Confluence](https://confluence.slac.stanford.edu/display/LSSTDESC/Home) and click "Log in", you will see a login screen:
+<img src="https://github.com/user-attachments/assets/aff40d5c-1cca-4b8c-853b-568d6ceea491" width=50%>
+
+Click "Federated Identity"
+
+On the next screen, find your institution by using the text box at the bottom where it says "Enter Identity Provider Here", click the institution's name and provide your credentials. 
+
+If all is well, you should be logged into SLAC Confluence and see your username displayed in the top right of the screen.
