@@ -5,7 +5,7 @@ DESC members that are associated with other projects, including Rubin Operations
 If you have been reminded that you have only a SLAC Unix account, you can proceed with these instructions
 
 * Create a SLAC Windows account by visiting this site: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
-    * Log in with your SLAC Unix credentials
+    * Log in with your SLAC Unix credentials  (if you have forgotten your password or it has expired, see these instructions)
     * You may already have a windows account (I make mistakes!), and if so, the web page will display this message:
 <img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=75%>
         
