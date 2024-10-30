@@ -13,6 +13,8 @@ If SLAC reports you already have a Windows account and you do not know the passw
 
 Otherwise, you can click "Create SSO Account" 
 
+* After you click "Create SSO Account", you may see what appears to be an error message, but is not: "You already submitted a SSO(windows) account request".  Ignore this and proceed to the next step.The message means that you just submitted your request and will not allow you to submit it again.
+
 * If SLAC has a valid email on file for you, you will receive an email with a link to create your Windows password with subject: [ACTION] SLAC Account - Password Onboarding or Reset"
     * We have reports that SLAC is sending out two emails with links to set your Windows password, only one of those emails will work
         Use the link that has **identity** and NOT **identity-dev** in the URL.  Here is a screenshot of the two emails you may receive:
