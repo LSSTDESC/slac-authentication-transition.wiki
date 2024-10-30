@@ -2,7 +2,7 @@ DESC members that are associated with other projects, including Rubin Operations
 
 ### You have only a SLAC Unix account
 
-If you have been reminded that you have only a SLAC Unix account, you can proceed with these instructions
+If you have been reminded that you have only a SLAC Unix account, you can proceed with these [instructions](#Reset-your-SLAC-Unix-account-Password)
 
 * Create a SLAC Windows account by visiting this site: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
     * Log in with your SLAC Unix credentials  (if you have forgotten your password or it has expired, see these instructions)
@@ -52,3 +52,13 @@ Once that is done, SLAC's training documentation states:
 _Your training completion should automatically post to your SLAC training record within 2 hours. If it does not, email a copy of your certificate to [slac-training@slac.stanford.edu](mailto:slac-training@slac.stanford.edu) to receive course credit._
 
 When SLAC accepts your course credit, they should re-enable your account.  You will likely need to reset your password.
+
+
+### Reset your SLAC Unix account Password
+
+The easiest way to do this, if you know your current/old password:
+
+try to reset the password using this web form:
+https://unix-password.slac.stanford.edu/chpw/kpasswd1.pl
+
+If that fails, the fastest way is to call SLAC IT as described in the web form. 
