@@ -20,7 +20,7 @@ Otherwise, you can click "Create SSO Account"
 
 * **Setting this password only impacts your SLAC Windows account NOT your SLAC Unix account**, the passwords on those two accounts are completely separate and must be maintained separately.
 * If you do not receive an email with ~30 minutes, it likely means SLAC does not have a valid email address on file for you.  Remember, the email SLAC has on file is completely separate from the DESC Member database. 
-    * Call SLAC IT Mon - Fri 7a - 6p Pacific +1 650 926 4357 and explain you are trying to set up your password for your new SLAC Windows account.
+    * Call SLAC IT Mon - Fri 7a - 6p Pacific +1 650 926 4357 and explain you are trying to set up your password for your new SLAC Windows account and also ask to update your email in SLAC's system.
 * Wait an hour for all the SLAC systems to be updated with your Windows credentials 
 * Test logging into SLAC Confluence using ["Federated Identity"](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-federated-identity)
 * The first time you log in via federated identity, you will likely be prompted to set up Duo two-factor authentication.  Details about two-factor authentication at SLAC are available: https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173
