@@ -9,7 +9,7 @@ If you have been reminded that you have only a SLAC Unix account, you can procee
     * You may already have a windows account (I make mistakes!), and if so, the web page will display this message:
 <img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=75%>
         
-If SLAC reports you already have a Windows account, please call SLAC IT to reset your password Mon - Fri 7a - 6p Pacific +1 650 926 4357
+If SLAC reports you already have a Windows account and you do not know the password, please call SLAC IT to reset your password Mon - Fri 7a - 6p Pacific +1 650 926 4357
 
 Otherwise, you can click "Create SSO Account" 
 
