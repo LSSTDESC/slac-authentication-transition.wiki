@@ -62,7 +62,9 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
 **If you do not receive an error when logging into your SLAC-recognized federated institution** and you click Continue:
 an email from the SLAC Identity Portal will be sent to you with the subject: **Invitation to join SLAC Identity Portal**
 
-This email will include a web link that you should click to open another web form
+**This is the beginning of the second part of Step 1, where you join the SLAC Identity Portal**
+
+The email with Subject: **Invitation to join SLAC Identity Portal" will include a web link that you should click to open another web form
 
 **Please note - this link expires when it is clicked, you can only visit this link once.**  
 
