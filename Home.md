@@ -62,7 +62,7 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
 **If you do not receive an error when logging into your SLAC-recognized federated institution** and you click Continue:
 an email from the SLAC Identity Portal will be sent to you with the subject: **Invitation to join SLAC Identity Portal**
 
-**This is the beginning of the second part of Step 1, where you join the SLAC Identity Portal**
+**This is the beginning of the second part of Step 1, where you register with the SLAC Identity Portal**
 
 The email with Subject: **Invitation to join SLAC Identity Portal" will include a web link that you should click to open another web form
 
@@ -87,6 +87,8 @@ The instructions for Step 2, are in the very first email you received, the SLAC 
 If you were successful in logging into your institution using your credentials, you will move on to Step 2 which is another link to a web form.  This web form will rename your SLAC Confluence username to match the username associated with whatever credentials you used to successfully perform the federated login you completed in Step 1.
 
 **This step requires that you know your external SLAC Crowd account username and password.** If you do not know your externals SLAC Crowd username, please [check this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing). If you need to reset your SLAC Crowd password, please [refer to these instructions](https://docs.google.com/document/d/1XcVmbfMRRB4FARwWphgAmM7NXQ1w0hPCGA4jgZ19oRs/edit#heading=h.fpyxlopc7hcm).
+
+If you see the error message: **You have not yet registered with the SLAC Identity Portal.**, please go back to Step 1 and make sure you complete both parts of that step. There are two web links to follow and complete in Step 1.
 
 **If you get to this point - you are done!  No need to move on to Steps 3 or 4.**
 
