@@ -2,16 +2,18 @@ DESC members that are associated with other projects, including Rubin Operations
 
 ### You have only a SLAC Unix account
 
-If you have been reminded that you have only a SLAC Unix account, you can proceed with these instructions
+If you have been reminded that you have only a SLAC Unix account, you can proceed with these instructions which will guide you through creating a new SLAC Windows Single Sign On (SSO) account which will have the same username as your SLAC Unix account. The passwords on the two accounts are also independent. 
 
 * Create a SLAC Windows account by visiting this site: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
     * Log in with your SLAC Unix credentials  (if you have forgotten your password or it has expired, [see these instructions](#Reset-your-SLAC-Unix-account-Password))
     * You may already have a windows account (I make mistakes!), and if so, the web page will display this message:
 <img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=75%>
         
+If you have a SLAC Windows account and know the password, then you may be all set!  Please proceed to test logging into SLAC Confluence using ["Federated Identity"](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-federated-identity)
+
 If SLAC reports you already have a Windows account and you do not know the password, please call SLAC IT to reset your password Mon - Fri 7a - 6p Pacific +1 650 926 4357
 
-Otherwise, you can click "Create SSO Account" 
+Otherwise, click "Create SSO Account" 
 
 * After you click "Create SSO Account", you may see what appears to be an error message, but is not: "You already submitted a SSO(windows) account request".  Ignore this and proceed to the next step.The message means that you just submitted your request and will not allow you to submit it again.
 
