@@ -3,9 +3,14 @@ In some cases, we are finding that SLAC-recognized federated institutions are no
 
 When an institution is a "federated institution" it means they agreed to a worldwide standard for identity providers.  This is governed by an organization called REFEDs and specifically we are talking about the category of federated institutions that fall under "[Research and Scholarship](https://refeds.org/category/research-and-scholarship)"  
 
-## My Federated Institution Is not 
+## My SLAC-recognized Federated Institution Is Not Working!
 
 SLAC IT has suggested we need DESC members who are using their credentials at a SLAC-recognized federated institution that is not providing the full set of attributes as described above, should reach out to their local IT department and request to be put in contact with the people who maintain their "Identity Provider".  It is also highly recommended that where there are multiple DESC members at the same federated institution with these problems, they should work together to reach out to their local IT departments.
+
+## List of Institutions that have FIXED their local Identity Provider
+
+Newcastle
+
 
 ## List of Institutions suspected of not provided the full set of required attributes
 
@@ -15,10 +20,10 @@ SLAC IT has suggested we need DESC members who are using their credentials at a 
 
 Lancaster University
 
-Newcastle
-
 Texas A&M University
 
 University of Oxford
 
 University of Portsmouth
+
+
