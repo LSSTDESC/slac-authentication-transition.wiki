@@ -22,6 +22,8 @@ Otherwise, click "Create SSO Account"
         Use the link that has **identity** and NOT **identity-dev** in the URL.  Here is a screenshot of the two emails you may receive:
 <img src="https://github.com/user-attachments/assets/67998e13-3597-47c4-ad17-fb76b29f2afc" width=60%>
 
+* If your email is handled by Microsoft 360, the links in the message may be mangled and unusable, if clicked you will receive **Error: token is invalid**. If this happens, we need to ask SLAC to send you this email again using another email address that you have that is not touched by Microsoft 360, such as a gmail address. Please reach out on Slack #desc-help or lsst-desc-help@slac.stanford.edu and we will open a ticket for you to get this taken care of.
+
 * **Setting this password only impacts your SLAC Windows account NOT your SLAC Unix account**, the passwords on those two accounts are completely separate and must be maintained separately.
 * If you do not receive an email with ~30 minutes, it likely means SLAC does not have a valid email address on file for you.  Remember, the email SLAC has on file is completely separate from the DESC Member database. 
     * Call SLAC IT Mon - Fri 7a - 6p Pacific +1 650 926 4357 and explain you are trying to set up your password for your new SLAC Windows account and also ask to update your email in SLAC's system.
