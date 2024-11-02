@@ -78,11 +78,11 @@ The email with Subject: **Invitation to join SLAC Identity Portal" will include 
 When you have completed this step successfully you should see (if you do not see this screen, something has gone wrong):
 <img src="https://github.com/user-attachments/assets/ff7aa443-6054-480b-b603-25a048d3eb6f" width=50%>
 
-Once you click Submit and see the "Thank you for accepting the invitation" message, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be guided to complete Step 2 (rename).
-
-The instructions for Step 2, are in the very first email you received, the SLAC Invitation with the subject: "Action needed to continue accessing SLAC resources"
+Once you click Submit and see the "Thank you for accepting the invitation" message, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be told to complete Step 2 (rename). 
 
 #### Step 2  Rename Confluence/Jira Username to Federated Username
+
+**The instructions for Step 2, are in the very first email you received, the SLAC Invitation with the subject: "Action needed to continue accessing SLAC resources"**
 
 If you were successful in logging into your institution using your credentials, you will move on to Step 2 which is another link to a web form.  This web form will rename your SLAC Confluence username to match the username associated with whatever credentials you used to successfully perform the federated login you completed in Step 1.
 
