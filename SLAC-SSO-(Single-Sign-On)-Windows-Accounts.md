@@ -24,15 +24,3 @@ Once SLAC agrees to reset your password, they will send you a "secure email" whi
 * You will know the message is a "secure email" if you see "Secure" in the subject line.
 
 
-
-## How to obtain a SLAC SSO (Single Sign On) Windows Account
-
-If you already have a SLAC Unix account, you can create a Windows account by [visiting this link](https://oraweb.slac.stanford.edu/apex/slac/f?p=136:1::::::) and logging in using your SLAC Unix credentials.
-
-You may already have a windows account, and if so, the web page will display this message:
-<img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=50%>
-Otherwise, you can click "Create SSO Account"
-
-It is not yet clear to me what happens next.  You may receive an email asking you to set up your password.  It will also be necessary to set up two-factor authentication. Details about two-factor authentication at SLAC are available: https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173
-
-If you get stuck in this process you should call SLAC IT:+1 650-926-4357 Monday - Friday 7a - 6p Pacific
