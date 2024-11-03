@@ -86,7 +86,7 @@ Once you click Submit and see the "Thank you for accepting the invitation" messa
 
 If you were successful in logging into your institution using your credentials, you will move on to Step 2 which is another link to a web form.  This web form will rename your SLAC Confluence username to match the username associated with whatever credentials you used to successfully perform the federated login you completed in Step 1.
 
-**This step requires that you know your external SLAC Crowd account username and password.** If you do not know your externals SLAC Crowd username, please [check this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing). If you need to reset your SLAC Crowd password, please [refer to these instructions](https://docs.google.com/document/d/1XcVmbfMRRB4FARwWphgAmM7NXQ1w0hPCGA4jgZ19oRs/edit#heading=h.fpyxlopc7hcm).
+**This step requires that you know your external SLAC Crowd account username and password.** If you do not know your externals SLAC Crowd username, please [check this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing). If you need to reset your SLAC Crowd password, please send an email to apps-admin@slac.stanford.edu.
 
 If you see the error message: **You have not yet registered with the SLAC Identity Portal.**, please go back to Step 1 and make sure you complete both parts of that step. There are two web links to follow and complete in Step 1.
 
