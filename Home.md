@@ -8,12 +8,16 @@ SLAC is changing how we authenticate into web applications such as SLAC Confluen
 
 **For all those with an External SLAC Crowd account and have received an invitation from SLAC IT:**
 
+**3-Nov-2024** When completing the invitation process outlined in the email you received from SLAC IT with the Subject: "Action needed to continue accessing SLAC resources", you will need to log into your SLAC Crowd/Confluence account one last time during Step 2 of the invitation process. If you do not recall your SLAC Crowd password or need a password reset, please send email to apps-admin@slac.stanford.edu and include your username.
+
 **27 Oct 2024** If you have already experienced problems completing the SLAC IT invitation process, SLAC IT has updated the associated web forms to provide detailed information when your SLAC-recognized federated institution fails to provide the full set of attributes required to authenticate with SLAC web applications such as SLAC Confluence. Please review the updated instructions below. If you have already experienced trouble with the invitation, please try again to obtain useful information about next steps.  If you have not yet completed the invitation process at all, please go ahead and proceed.  In all cases, if you receive an error, please continue to inform us on Slack #desc-help or lsst-desc-help@slac.stanford.edu
 
 **25 Oct 2024** Even if you are associated with a Federated Institution - we have documented problems that require working with your local IT department before you can complete the invitation process.  A deeper dive into the problem and a list of institutions with known issues [available here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions)
 
 **For those with SLAC Computing accounts**
  
+**3 Nov 2024** Once you haev your SLAC Windows SSO account set up, please be aware that these accounts require you log in at least once every 60 days, or your account will be deactivated.  Please log into SLAC Confluence at least once every 60 days to prevent this from happening. If you do find your SLAC Windows SSO account is deactivated, please [see these instructions for next steps.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-SSO-(Single-Sign-On)-Windows-Accounts#what-to-do-if-your-windows-account-is-deactivated-or-password-needs-reset).
+
 **27 Oct 2024** I will be addressing your specific next steps as quickly as possible.
 
 ## FAQ
