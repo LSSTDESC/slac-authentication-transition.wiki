@@ -26,6 +26,8 @@ Texas A&M University
 
 Universidade Estadual de Londrina
 
+University of Manchester
+
 University of Oxford
 
 University of Portsmouth
