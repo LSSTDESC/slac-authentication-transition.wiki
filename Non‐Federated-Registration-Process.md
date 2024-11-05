@@ -7,7 +7,7 @@ OR
 
 * you complete Step 3 in the SLAC IT email with Subject **"Collaborator Invitation to SLAC Resources"** which is sent to you when you first join the DESC.
 
-## Here is an outline of the steps involved to apply for a SLAC Computing Account
+## Outline of the steps involved to apply for a SLAC Computing Account
 
 * Step 3 provides a link where you initiate the process of applying for SLAC Computing account.  Clicking the link in the email and following the instructions results in a "petition" being created in the SLAC Identity Portal.  
 * Once that petition is approved, an email with the Subject: "Initial request to join the SLAC Identity Portal has been approved" will be sent to you.
@@ -41,4 +41,7 @@ OR
 
 <img src="https://github.com/user-attachments/assets/d0c9c8ff-60d1-40af-a4f4-df90ebeff5e4" width=50%>
 
+## After You Submit your Site Access Form
 
+* Keep alert for any emails from SLAC Human Resources in case they reach out with questions about your application. 
+    * You could whitelist the domain slac.stanford.edu in your email client to help prevent these messages going to your Spam folder
