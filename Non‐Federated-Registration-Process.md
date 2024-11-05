@@ -22,7 +22,14 @@ OR
 * If you choose "Yes" for "Are you a U.S. Citizen?", you will be presented with one final question, answer Yes or No then click Continue
 <img src="https://github.com/user-attachments/assets/f6894e54-b4f7-4179-b1de-cc60908c6f61" width=50%>
 
-* If you choose "No" for "Are you a U.S. Citizen?", additional questions will appear:
+* If you choose "No" for "Are you a U.S. Citizen?", additional questions will appear. Please submit an CV with the following guidelines:
+    * The CV must be written in English
+    * All education and work history back to the start of college (within the last 10 years)
+    * Beginning and end dates of education and experience must include month and year (mm/yyyy format)
+    * Include all science and technology specialties
+    * Names of all academic institutions attended must be current/accurate
+    * There should be no time gap. If any gaps in education and/or employment, it must be noted and explained
+    * Do not include social security numbers, government ID numbers, passport numbers, or any other similar data
 
 <img src="https://github.com/user-attachments/assets/f36e7cd4-363d-48f9-ac19-268c015af7ac" width=50%>
 
