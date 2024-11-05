@@ -9,7 +9,11 @@ SLAC IT has suggested we need DESC members who are using their credentials at a 
 
 ## List of Institutions that have FIXED their local Identity Provider
 
+Cambridge
+
 Newcastle
+
+University of Oxford
 
 
 ## List of Institutions suspected of not provided the full set of required attributes
@@ -27,8 +31,6 @@ Texas A&M University
 Universidade Estadual de Londrina
 
 University of Manchester
-
-University of Oxford
 
 University of Portsmouth
 
