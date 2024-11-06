@@ -4,9 +4,9 @@ SLAC is changing how we authenticate into web applications such as SLAC Confluen
 
 ## NEWS  
 
-**29 Oct 2024**  SLAC has extended the deadline to transition fully to federated login to access SLAC Confluence and PubDB to Monday, November 4, 2024
-
 **For all those with an External SLAC Crowd account and have received an invitation from SLAC IT:**
+
+**6 Nov 2024** [Documentation is available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Non%E2%80%90Federated-Registration-Process) to help those applying for SLAC Computing accounts using Step 3 of the invitation process "Non-Federated Registration". 
 
 **3-Nov-2024** When completing the invitation process outlined in the email you received from SLAC IT with the Subject: "Action needed to continue accessing SLAC resources", you will need to log into your SLAC Crowd/Confluence account one last time during Step 2 of the invitation process. If you do not recall your SLAC Crowd password or need a password reset, please send email to apps-admin@slac.stanford.edu and include your username.
 
