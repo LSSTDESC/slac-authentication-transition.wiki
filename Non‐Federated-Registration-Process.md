@@ -7,6 +7,10 @@ OR
 
 * you complete Step 3 in the SLAC IT email with Subject **"Collaborator Invitation to SLAC Resources"** which is sent to you when you first join the DESC.
 
+### Note
+
+It is understood that the "Non-Federated Registration" process is a big change especially to those who are not U.S. citizens. There are plans to offer an alternative called an "Identity Provider of Last Resort" which should be a much lighter weight process.  It is unfortunately unknown how long it will take to make that option available and the registration process described below is currently the only path forward.
+
 ## Outline of the steps involved to apply for a SLAC Computing Account
 
 * Step 3 provides a link where you initiate the process of applying for SLAC Computing account.  Clicking the link in the email and following the instructions results in a "petition" being created in the SLAC Identity Portal.  
