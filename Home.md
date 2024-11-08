@@ -111,6 +111,8 @@ Once you have been assigned a SLAC username which would be created in Step 3, cl
 
 Once you complete the invitation process, you should test logging into SLAC Confluence and PubDB using your federated identity credentials.
 
+Please be aware that PubDB updated 6 times a day with the new usernames so that DESC members can log in.  Please wait a few hours and then try to log into PubDB.
+
 When you visit a SLAC web application such as the [DESC space in SLAC Confluence](https://confluence.slac.stanford.edu/display/LSSTDESC/Home) and click "Log in", you will see a login screen:
 <img src="https://github.com/user-attachments/assets/aff40d5c-1cca-4b8c-853b-568d6ceea491" width=50%>
 
