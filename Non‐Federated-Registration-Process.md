@@ -49,3 +49,13 @@ It is understood that the "Non-Federated Registration" process is a big change e
 
 * Keep alert for any emails from SLAC Human Resources in case they reach out with questions about your application. 
     * You could whitelist the domain slac.stanford.edu in your email client to help prevent these messages going to your Spam folder
+
+## Once you have your SLAC Windows account
+
+* Return to the email from SLAC IT with the Subject: "Action needed to continue accessing SLAC resources" and complete Step 4.
+    * This step requires that you know your external SLAC Crowd account username and password. 
+        * If you do not know your externals SLAC Crowd username, please [check this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing). If you need to reset your SLAC Crowd password, please send an email to [apps-admin@slac.stanford.edu](mailto:apps-admin@slac.stanford.edu).
+
+* You will need to complete the annual SLAC Cybersecurity training within a week after your SLAC Windows account is enabled. SLAC IT will send you an email with instructions. If you do not complete the required training, your Windows account will be disabled. You can still complete the training and SLAC IT will automatically re-enable your access within 1 hour of successful completion of the training.  Alternately, you may contact the IT Help Desk during normal business hours to have your account re-enabled if you have proof of completion (see contact details below).
+
+ 
