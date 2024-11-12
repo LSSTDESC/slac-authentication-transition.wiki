@@ -8,6 +8,8 @@ To reduce the chances of missing this email, please do the following:
 
 Once you receive the email invitation, please follow the instructions carefully. If at any time you have questions, reach out on #desc-help or via email to [lsst-desc-help@slac.stanford.edu](mailto:lsst-desc-help@slac.stanford.edu).
 
+**If you are also working with Rubin, USDF, or commissioning, please let DESC know, by reaching out on LSSTC Slack #desc-help or email lsst-desc-help@slac.stanford.edu, rather than continuing with the invitation below.  If your work with Rubin means you already have or are applying for a SLAC Computing account, we can work with Rubin to coordinate setting up your SLAC Computing account to access DESC resources**
+
 ### Detailed Instructions for handling the SLAC Invitation email
 
 #### Step 1
