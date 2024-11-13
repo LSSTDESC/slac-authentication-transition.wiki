@@ -49,6 +49,7 @@ It is understood that the "Non-Federated Registration" process is a big change e
 
 * Keep alert for any emails from SLAC Human Resources in case they reach out with questions about your application. 
     * You could whitelist the domain slac.stanford.edu in your email client to help prevent these messages going to your Spam folder
+    * Message will likely come from: psoft_hprd@slac.stanford.edu with a subject line like: **"More information is requested."**
 
 ## Once you have your SLAC Windows account
 
