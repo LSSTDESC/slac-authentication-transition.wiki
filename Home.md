@@ -118,6 +118,6 @@ When you visit a SLAC web application such as the [DESC space in SLAC Confluence
 
 Click "Federated Identity"
 
-On the next screen, find your institution by using the text box at the bottom where it says "Enter Identity Provider Here", click the institution's name and provide your credentials. 
+On the next screen, find your institution by using the text box at the bottom where it says "Enter Identity Provider Here", click the institution's name and provide your credentials. You will use the same username and password you would normally use at your institution.
 
 If all is well, you should be logged into SLAC Confluence and see your username displayed in the top right of the screen.
