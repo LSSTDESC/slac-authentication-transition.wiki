@@ -55,7 +55,7 @@ It is understood that the "Non-Federated Registration" process is a big change e
 
 * SLAC will send you an email with the subject: "Cyber Training Coming Due" requesting that you complete the required annual SLAC CyberSecurity Training within a week.  
 
-* Return to the email from SLAC IT with the Subject: "Action needed to continue accessing SLAC resources" and **complete Step 4**.
+* Return to the email from SLAC IT with the Subject: "Action needed to continue accessing SLAC resources" and **complete Step 4**.  This step is reassigning your old SLAC Crowd account with your new SLAC Windows account.  After this is completed, you can log into SLAC Confluence.
     * This step requires that you know your external SLAC Crowd account username and password. 
         * If you do not know your externals SLAC Crowd username, please [check this spreadsheet](https://docs.google.com/spreadsheets/d/1Pk_gxEno4c1kH86ORG3hNirmjBtOFgIkft9f5zQB86A/edit?usp=sharing). If you need to reset your SLAC Crowd password, please send an email to [apps-admin@slac.stanford.edu](mailto:apps-admin@slac.stanford.edu).
 
