@@ -6,6 +6,8 @@ SLAC is changing how we authenticate into web applications such as SLAC Confluen
 
 **For all those with an External SLAC Crowd account and have received an invitation from SLAC IT:**
 
+**25 Nov 2024** Those that obtain a new SLAC Computing Account will need to return to [Step 4](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Home/_edit#step-4-rename-confluencejira-username-to-slac-username--only-do-this-if-you-completed-step-3) below to "rename" their old SLAC Confluence/Crowd account with their SLAC credentials. 
+
 **6 Nov 2024** [Documentation is available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Non%E2%80%90Federated-Registration-Process) to help those applying for SLAC Computing accounts using Step 3 of the invitation process "Non-Federated Registration". 
 
 **3-Nov-2024** When completing the invitation process outlined in the email you received from SLAC IT with the Subject: "Action needed to continue accessing SLAC resources", you will need to log into your SLAC Crowd/Confluence account one last time during Step 2 of the invitation process. If you do not recall your SLAC Crowd password or need a password reset, please send email to apps-admin@slac.stanford.edu and include your username.
