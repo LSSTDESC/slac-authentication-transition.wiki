@@ -102,6 +102,7 @@ When you click the web link for Step 2, you will open a web form.
 * To the right of "SLAC Confluence/Jira Existing Password" you should see your old SLAC external Crowd/Confluence username, if not, type it in
 * Next Provide your password associated with your old SLAC external Crowd/Confluence username, this should be the last time you will need this account. If you have forgotten your old external SLAC Crowd/Confluence username or password, please email apps-admin@slac.stanford.edu and lsst-desc-help@slac.stanford.edu.
 * Click "Change Username" at the bottom of the form.
+* **Please wait one full minute for the rename process to complete**
 <img src="https://github.com/user-attachments/assets/43c74e23-9d32-4f76-b665-3a5e13c4c8ea" width=70%>
 
 ##### If you get to this point - you are done!  No need to move on to Steps 3 or 4.
