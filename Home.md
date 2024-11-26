@@ -96,6 +96,14 @@ If you were successful in logging into your institution using your credentials, 
 
 If you see the error message: **You have not yet registered with the SLAC Identity Portal.**, please go back to Step 1 and make sure you complete both parts of that step. There are two web links to follow and complete in Step 1.
 
+When you click the web link for Step 2, you will open a web form.  
+* Check to see if your federated institution username appears to the right of "Your New Username" or if you see "Login to an Identity Provider" 
+    * If you see "Login to an Identity Provider", click it and log into your federated institution using the same username and password you used for Step 1.
+* To the right of "SLAC Confluence/Jira Existing Password" you should see your old SLAC external Crowd/Confluence username, if not, type it in
+* Next Provide your password associated with your old SLAC external Crowd/Confluence username, this should be the last time you will need this account. If you have forgotten your old external SLAC Crowd/Confluence username or password, please email apps-admin@slac.stanford.edu and lsst-desc-help@slac.stanford.edu.
+* Click "Change Username" at the bottom of the form.
+<img src="https://github.com/user-attachments/assets/43c74e23-9d32-4f76-b665-3a5e13c4c8ea" width=70%>
+
 ##### If you get to this point - you are done!  No need to move on to Steps 3 or 4.
 You have registered you institutional credentials with SLAC and from now on, you will be using those credentials to log into SLAC Confluence and PubDB.  [See these instructions](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Home/_edit#logging-into-slac-confluence-using-your-federated-identity) that explain how you will be logging into SLAC web applications from now on.
 
