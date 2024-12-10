@@ -7,9 +7,9 @@
 
 ### What to do if your Windows account is deactivated or Password Needs Reset?
 
-The easiest path is to call SLAC IT Service Desk (650) 926-4357(HELP) open 7a - 6p Pacific Monday through Friday. SLAC IT will re-enable your account and provide you a temporary password over the phone. If you absolutely cannot call SLAC IT, please post on Slack #desc-help or send email to lsst-desc-help@slac.stanford.edu. DESC Operations will open a ticket for you with SLAC IT to re-activate your account.
+The easiest path is to call SLAC IT Service Desk (650) 926-4357(HELP) open 7a - 6p Pacific Monday through Friday. SLAC IT will re-enable your account and provide you a temporary password over the phone. If you cannot call SLAC IT, please open a ticket with SLAC IT Help by using this [web form](https://slacprod.servicenowservices.com/it_services?id=services&sys_id=be4fb5851b37f4109317a7dbe54bcb0f).  You will not be able to login, but can submit the ticket as a guest.  In your message, note that you are a LSST DESC member and provide your username. If you are unable to get a response from SLAC IT, please post on Slack #desc-help or send email to lsst-desc-help@slac.stanford.edu. DESC Operations will open a ticket for you with SLAC IT to re-activate your account.
 
-When you call the SLAC IT Service Desk, they may require some identification to prove your identity.  Some options to prove your identity include:
+If you call the SLAC IT Service Desk, they may require some identification to prove your identity.  Some options to prove your identity include:
 
 * SLAC ID badge or another form of picture ID
     * You can request to schedule a Zoom with SLAC IT to show them your identification, rather than sending an image of your document.
@@ -19,7 +19,7 @@ When you call the SLAC IT Service Desk, they may require some identification to 
 * DUO Push 
     * this is the two-factor authentication application SLAC uses and should have been set up when you created your SLAC Windows SSO account Details, including the phone number you can call is on this page: ["Unlocking your SLAC account"](https://it.slac.stanford.edu/support/KB0010155#mcetoc_1gcp3t7e88)
 
-If handling the SLAC Windows account reactivation via a ticket opened by DESC Operations, once SLAC agrees to re-enable your account:
+If handling the SLAC Windows account reactivation via a ticket, once SLAC agrees to re-enable your account:
 * SLAC IT will send you a "secure email" which is a bit tricky to handle. When sent outside of SLAC the message is encrypted and sent as an attachment. "The recipient must open the message and enter the password that they created when they registered their email address with the Proofpoint Encryption Service."  [Details here.](https://slacprod.servicenowservices.com/kb_view.do?sysparm_article=KB0011080)  
     * This password to read the email has nothing to do with your SLAC Windows or Unix account, it is strictly a password used to read these "secure email" messages from SLAC.
     * You will know the message is a "secure email" if you see "Secure" in the subject line.
