@@ -70,4 +70,4 @@ The easiest way to do this, if you know your current/old password:
 try to reset the password using this web form:
 https://unix-password.slac.stanford.edu/chpw/kpasswd1.pl
 
-If that fails, the fastest way is to call SLAC IT as described in the web form. 
+If that fails, the fastest way is to call SLAC IT as described in the web form. If that is not possible, send email to lsst-desc-help@slac.stanford.edu or post on #desc-help on Slack to request a ticket be opened for you.
