@@ -44,7 +44,7 @@ On the next screen, click on "SLAC Login" and log in using your SLAC Windows SSO
 
 If this is the first time you have logged in using your SLAC Windows credentials, you may be prompted to set up DUO for two-factor authentication.  Details about Duo and two-factor authentication at SLAC are available [on this web page](https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173)
 
-If you previously had a SLAC Crowd account to access the DESC Confluence space, you still need to do a "rename" as part of the SLAC invitation process [described here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki#step-2--rename-confluencejira-username-to-federated-username) 
+If you previously had an external SLAC Crowd account to access the DESC Confluence space, you still need to do a "rename" as part of the SLAC invitation process [described here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki#step-2--rename-confluencejira-username-to-federated-username) 
 
 
 ### How to complete the annual SLAC CyberSecurity Training
