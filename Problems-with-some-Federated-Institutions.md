@@ -13,6 +13,8 @@ Cambridge
 
 Newcastle
 
+NOIRLab
+
 University of Oxford
 
 
@@ -27,8 +29,6 @@ Australian National University (anu.edu.au)
 Lancaster University
 
 LLNL (will not fix)
-
-NOIRLab (should be fixed ~June 2025)
 
 Texas A&M University
 
