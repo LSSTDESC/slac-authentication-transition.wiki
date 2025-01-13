@@ -38,8 +38,6 @@ If you do not have an existing device for SLAC Duo, you will be presented with a
 
 #### Setting up Duo Mobile in Duo Self Service Portal
 
-**Note:** You can also configure your Duo Mobile App in Stanford's Duo at [Stanford's Duo Central portal. ](https://sso-531b0865.sso.duosecurity.com/devices)This portal is similar to SLAC Duo, so you can follow the same instructions after selecting "Add a device"
-
 After navigation through Duo to the UI to add a device, you will then be presented with a dialog to choose a multi-factor device to enroll, select "Duo Mobile"
 
 You will then be prompted to send a link to your phone to download the Duo Mobile application. If you select "I have a tablet," you will receive a dialog message instead of a text message to a phone.
