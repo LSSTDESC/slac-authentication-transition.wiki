@@ -27,13 +27,11 @@ If handling the SLAC Windows account reactivation via a ticket, once SLAC agrees
 
 ### Setting up a Second Factor Device in Duo
 
-To set up your YubiKey for FIDO2/Webauthn or Duo Mobile app in SLAC Duo, browse to any website that requires SLAC single sign-on, for example [SLAC Today](https://intranet.slac.stanford.edu/) or [SLAC Microsoft 365](https://login.microsoftonline.com/). If you are adding a new device and have previously selected "Remember Me" in your browser, then you will need to clear your cookies for the DUO site or start in incognito mode to be sure that you are presented with the Duo UI
-
-To set up your YubiKey for OTP, browse to the [YubiKey Self-Service page.](https://identity.slac.stanford.edu/YubiKeyRegistration) This page requires SLAC single sign-on to access, so if this is your first device, you will need to follow the instructions to register your YubiKey as a FIDO2/Webauthn device before continuing to OTP setup.
+To set up your YubiKey for FIDO2/Webauthn or Duo Mobile app in SLAC Duo, browse to any website that requires SLAC single sign-on, for example [SLAC Confluence](https://confluence.slac.stanford.edu/). If you are adding a new device and have previously selected "Remember Me" in your browser, then you will need to clear your cookies for the DUO site or start in incognito/private window to be sure that you are presented with the Duo UI.
 
 #### Setting up your First Device in Duo Self Service Portal (Webauthn/Duo Mobile)
 
-If you do not have an existing device for SLAC Duo, you will be presented with a series of pages introducing Duo and its importance to safe computing. You can review and continue through these pages. When these are complete, you will be asked to choose which type of second-factor device to enroll (Skip the next section)
+If you do not have an existing device for SLAC Duo, you will be presented with a series of pages introducing Duo and its importance to safe computing. You can review and continue through these pages. When these are complete, you will be asked to choose which type of second-factor device to enroll 
 
 
 #### Setting up Duo Mobile in Duo Self Service Portal
@@ -48,7 +46,9 @@ To complete the setup, you will be asked to respond to a push notification.
 
 #### Setting up an Additional Device in Duo Self Service Portal (Webauthn/Duo Mobile)
 
-Step 1) You can access the Duo Self-Service Portal by selecting "Other options" in the dialog if Duo has already remembered a second factor preference for you. Select the "Manage Devices" option that appears at the end of the list of your registered devices. You will be asked to verify your authentication with a strong MFA option before proceeding.
+Step 1) Visit the [SLAC Confluence](https://confluence.slac.stanford.edu/) using an incognito/private window
 
-Step 2) You will be presented with a portal to manage your devices. Select the tile to add a new multifactor device:
+Step 2) You can access the Duo Self-Service Portal by selecting "Other options" in the dialog if Duo has already remembered a second factor preference for you. Select the "Manage Devices" option that appears at the end of the list of your registered devices. You will be asked to verify your authentication with a strong MFA option before proceeding.
+
+Step 3) You will be presented with a portal to manage your devices. Select the tile to add a new multifactor device.
 
