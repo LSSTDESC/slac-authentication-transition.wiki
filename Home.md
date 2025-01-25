@@ -116,6 +116,9 @@ If you were not able to find a federated login that is acceptable to SLAC, you w
 
 Once you have been assigned a SLAC username which would be created in Step 3, click the link under Step 4 in your original SLAC Invitation email to use your Invitation ID to rename your old SLAC Confluence/Jira username to your new SLAC username
 
+* You will need to provide your password associated with your old SLAC external Crowd/Confluence username, this should be the last time you will need this account. If you have forgotten your old external SLAC Crowd/Confluence username or password, please email apps-admin@slac.stanford.edu to request a temporary password.
+* When you have filled in the form, click "Change Username" at the bottom of the form.
+* **Please wait one full minute for the rename process to complete**
 
 ### Logging into SLAC Confluence using your Federated Identity
 
