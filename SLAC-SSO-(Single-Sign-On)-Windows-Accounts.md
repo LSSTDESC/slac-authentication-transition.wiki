@@ -23,7 +23,7 @@ If handling the SLAC Windows account reactivation via a ticket, once SLAC agrees
 * SLAC IT will send you a "secure email" which is a bit tricky to handle. When sent outside of SLAC the message is encrypted and sent as an attachment. "The recipient must open the message and enter the password that they created when they registered their email address with the Proofpoint Encryption Service."  [Details here.](https://slacprod.servicenowservices.com/kb_view.do?sysparm_article=KB0011080)  
     * This password to read the email has nothing to do with your SLAC Windows or Unix account, it is strictly a password used to read these "secure email" messages from SLAC.
     * You will know the message is a "secure email" if you see "Secure" in the subject line.
-    * The temporary password provided is valid only for at most 24 hours.  If you are unable to log into your SLAC Windows SSO account in that time, we will have to ask SLAC IT to re-enable your Windows account and send a new temporary password.
+    * The temporary password provided is valid until 5am Pacific the morning after it is sent.  If you are unable to log into your SLAC Windows SSO account in that time, we will have to ask SLAC IT to re-enable your Windows account and send a new temporary password.
 
 ### Setting up a Second Factor Device in Duo
 
