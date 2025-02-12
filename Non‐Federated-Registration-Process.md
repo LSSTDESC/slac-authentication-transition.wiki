@@ -63,4 +63,6 @@ It is understood that the "Non-Federated Registration" process is a big change e
 
 * You will need to complete the annual **SLAC Cybersecurity training within a week after your SLAC Windows account is enabled. SLAC IT will send you an email with instructions with the subject "Cyber Training Coming Due".** If you do not complete the required training, your Windows account will be disabled. You can still complete the training and SLAC IT will automatically re-enable your access within 1 hour of successful completion of the training.  Alternately, you may contact the IT Help Desk during normal business hours to have your account re-enabled if you have proof of completion (see contact details below).
 
+* To maintain your SLAC Windows account, you need to log into SLAC resources at least once every 60 days. You can do this by logging into SLAC confluence (confluence.slac.stanford.edu) using your SLAC credentials.  SLAC will send you an email reminder using the email they have on record with the subject line: "ACTION REQUIRED: Log in to your SLAC account".  The email SLAC uses does not necessarily match what you have stored in the DESC member database.  
+
  
