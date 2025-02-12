@@ -111,11 +111,11 @@ When you click the web link for Step 4, you will open a web form.
 
 ### Logging into SLAC Confluence using your Federated Identity
 
-**If you are a SLAC Computing account holder - [please see these instructions instead](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-your-slac-federated-identity).**
+**If you are a SLAC Computing account holder - [please see these instructions instead](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-your-slac-federated-identity), otherwise read on.**
 
 Once you complete the invitation process, you should test logging into SLAC Confluence and PubDB using your federated identity credentials.
 
-Please be aware that PubDB updated 6 times a day with the new usernames so that DESC members can log in.  Please wait a few hours and then try to log into PubDB.
+Please be aware that PubDB is updated 6 times a day with the new usernames so that DESC members can log in.  Please wait a few hours and then try to log into PubDB.
 
 When you visit a SLAC web application such as the [DESC space in SLAC Confluence](https://confluence.slac.stanford.edu/display/LSSTDESC/Home) and click "Log in", you will see a login screen:
 <img src="https://github.com/user-attachments/assets/aff40d5c-1cca-4b8c-853b-568d6ceea491" width=50%>
