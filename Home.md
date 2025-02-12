@@ -1,26 +1,6 @@
 # 2024 SLAC Authentication Transition Documentation.
 
-SLAC is changing how we authenticate into web applications such as SLAC Confluence and PubDB.  Starting Monday, November 4, 2024 at 6a Pacific, all will be required to used federated login to access SLAC Confluence and PubDB.
-
-## NEWS  
-
-**For all those with an External SLAC Crowd account and have received an invitation from SLAC IT:**
-
-**25 Nov 2024** Those that obtain a new SLAC Computing Account will need to return to [Step 4](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Home/_edit#step-4-rename-confluencejira-username-to-slac-username--only-do-this-if-you-completed-step-3) below to "rename" their old SLAC Confluence/Crowd account with their SLAC credentials. 
-
-**6 Nov 2024** [Documentation is available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Non%E2%80%90Federated-Registration-Process) to help those applying for SLAC Computing accounts using Step 3 of the invitation process "Non-Federated Registration". 
-
-**3-Nov-2024** When completing the invitation process outlined in the email you received from SLAC IT with the Subject: "Action needed to continue accessing SLAC resources", you will need to log into your SLAC Crowd/Confluence account one last time during Step 2 of the invitation process. If you do not recall your SLAC Crowd password or need a password reset, please send email to apps-admin@slac.stanford.edu and include your username.
-
-**27 Oct 2024** If you have already experienced problems completing the SLAC IT invitation process, SLAC IT has updated the associated web forms to provide detailed information when your SLAC-recognized federated institution fails to provide the full set of attributes required to authenticate with SLAC web applications such as SLAC Confluence. Please review the updated instructions below. If you have already experienced trouble with the invitation, please try again to obtain useful information about next steps.  If you have not yet completed the invitation process at all, please go ahead and proceed.  In all cases, if you receive an error, please continue to inform us on Slack #desc-help or lsst-desc-help@slac.stanford.edu
-
-**25 Oct 2024** Even if you are associated with a Federated Institution - we have documented problems that require working with your local IT department before you can complete the invitation process.  A deeper dive into the problem and a list of institutions with known issues [available here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Problems-with-some-Federated-Institutions)
-
-**For those with SLAC Computing accounts**
- 
-**3 Nov 2024** Once you haev your SLAC Windows SSO account set up, please be aware that these accounts require you log in at least once every 60 days, or your account will be deactivated.  Please log into SLAC Confluence at least once every 60 days to prevent this from happening. If you do find your SLAC Windows SSO account is deactivated, please [see these instructions for next steps.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-SSO-(Single-Sign-On)-Windows-Accounts#what-to-do-if-your-windows-account-is-deactivated-or-password-needs-reset).
-
-**27 Oct 2024** I will be addressing your specific next steps as quickly as possible.
+SLAC has changed how we authenticate into web applications such as SLAC Confluence and PubDB.  Starting Monday, November 4, 2024 at 6a Pacific, all will be required to used federated login to access SLAC Confluence and PubDB.
 
 ## FAQ
 
@@ -28,7 +8,7 @@ Please see this [FAQ](https://github.com/LSSTDESC/slac-authentication-transition
 
 ## Types of Accounts to Access SLAC Resources
 
-Most DESC members have an "External SLAC Crowd Account", which allows you to authenticate to access SLAC Confluence and PubDB.  These accounts do not grant access to SLAC computing resources.  
+Most DESC members had an "External SLAC Crowd Account", which allowed you to authenticate to access SLAC Confluence and PubDB.  These accounts do not grant access to SLAC computing resources.  
 
 DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account and/or a SLAC Windows Single Sign On (SSO) account.
 
@@ -44,7 +24,7 @@ All DESC members with External SLAC Crowd Accounts should have received an invit
 **To reduce the chances of missing this email, please do the following:**
 * Whitelist the domain slac.stanford.edu in your email application
 * Search for email with the subject: "Action needed to continue accessing SLAC resources" 
-* If you do not receive this email from SLAC IT or communication from DESC Operations Management by Monday, October 28, 2024, and know that you do not have a SLAC Computing account (see below), please reach out on Slack #desc-help or send email to lsst-desc-help@slac.stanford.edu.
+* If you did not receive or cannot find this email from SLAC IT or communication from DESC Operations Management by Monday, October 28, 2024, and know that you do not have a SLAC Computing account (see below), please reach out on Slack #desc-help or send email to lsst-desc-help@slac.stanford.edu.
 
 **Once you receive the email invitation, please follow the instructions carefully.** If at any time you have questions, reach out on #desc-help or via email to lsst-desc-help@slac.stanford.edu. 
 
@@ -111,6 +91,10 @@ You have registered you institutional credentials with SLAC and from now on, you
 #### Step 3  Non-Federated Registration - **Only move on to this step if you were unable to successfully complete Steps 1 and 2.**
 
 If you were not able to find a federated login that is acceptable to SLAC, you will need to register for a SLAC Computing account.  There will be a web link in the first email you received that is used to initiate this process. 
+
+There is [documentation available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Non%E2%80%90Federated-Registration-Process) to help those applying for SLAC Computing accounts. 
+
+Once you obtain a new SLAC Computing Account you will need to return to Step 4 to "rename" your old SLAC Confluence/Crowd account to your new SLAC credentials. 
 
 #### Step 4: Rename Confluence/Jira Username to SLAC Username  **Only Do this if you completed Step 3**
 
