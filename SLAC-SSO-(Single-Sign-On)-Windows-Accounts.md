@@ -2,8 +2,14 @@
 
 * [SLAC’s Password Policy](https://slac.sharepoint.com/sites/SLACPolicies/Shared%20Documents/SLAC-only%20Policies/IT-071-ComputerSecurityPassword.pdf) indicates that accounts will be deactivated if there are no logins over 60 days.
     * SLAC Unix and SLAC SSO (Windows) accounts are completely separate as are their passwords. 
-    * Logging into Confluence and PubDB will count as a Windows login. 
-    * Please attempt to log in at least once every 60 days, otherwise you will need to contact SLAC IT to get your account reactivated.
+    * Logging into Confluence or PubDB counts as a Windows login. 
+    * Please log in at least once every 60 days, otherwise you will need to contact SLAC IT to get your account reactivated.
+    * An email reminder will be sent with the subject line: **"ACTION REQUIRED: Log in to your SLAC account"**
+* Annual SLAC CyberSecurity training is required.  
+    * An email reminder will be sent to you with the subject line: **"Cyber Training Coming Due"**
+
+**Please note that SLAC will use the email they have on record which is not necessarily the same as the email you have stored in the DESC member database. If you have a change of email, it is important to alert SLAC IT Help**
+
 
 ### What to do if your Windows account is deactivated or Password Needs Reset?
 
