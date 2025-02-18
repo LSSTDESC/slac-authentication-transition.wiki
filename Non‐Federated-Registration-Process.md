@@ -5,7 +5,7 @@ If you do not have credentials at a SLAC-recognized Federated institution, then 
 
 OR 
 
-* you complete Step 3 in the SLAC IT email with Subject **"Collaborator Invitation to SLAC Resources"** which is sent to you when you first join the DESC.
+* you complete Step 3 in the SLAC IT email with Subject **"Collaborator Invitation to SLAC Resources"** which is sent to you when you first join the DESC.  The message will also include the text: "Please click the link below to complete the SLAC Site Access Portal form for federal approval." 
 
 ### Note
 
@@ -13,7 +13,7 @@ It is understood that the "Non-Federated Registration" process is a big change e
 
 ## Outline of the steps involved to apply for a SLAC Computing Account
 
-* Step 3 provides a link where you initiate the process of applying for SLAC Computing account.  Clicking the link in the email and following the instructions results in a "petition" being created in the SLAC Identity Portal.  
+* Step 3 in the original SLAC Invitation email provides a link where you initiate the process of applying for SLAC Computing account.  Clicking the link in the email and following the instructions results in a "petition" being created in the SLAC Identity Portal.  
 * Once that petition is approved, an email with the Subject: "Initial request to join the SLAC Identity Portal has been approved" will be sent to you.
 * The email will include a link to start the **SLAC Site Access Portal Form**, clicking on that link will lead you to this screen, choose "Affiliate, Scientific User, Unpaid Intern" and click "Next"
 <img src="https://github.com/user-attachments/assets/05a9d7d1-7544-40ea-a739-b04d3770f11d" width=40%>
