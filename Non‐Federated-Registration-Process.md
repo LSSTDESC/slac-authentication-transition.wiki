@@ -5,7 +5,7 @@ If you do not have credentials at a SLAC-recognized Federated institution, then 
 
 OR 
 
-* you complete Step 3 in the SLAC IT email with Subject **"Collaborator Invitation to SLAC Resources"** which is sent to you when you first join the DESC.  The message will also include the text: "Please click the link below to complete the SLAC Site Access Portal form for federal approval." 
+* you complete Step 3 in the SLAC IT email with Subject **"Collaborator Invitation to SLAC Resources"** which is sent to you when you first join the DESC.  
 
 ### Note
 
