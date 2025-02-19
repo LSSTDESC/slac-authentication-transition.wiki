@@ -2,7 +2,9 @@ DESC members that are associated with other projects, including Rubin Operations
 
 ### You have only a SLAC Unix account
 
-If you have been reminded that you have only a SLAC Unix account, you can proceed with these instructions which will guide you through creating a new SLAC Windows Single Sign On (SSO) account which will have the same username as your SLAC Unix account. The passwords on the two accounts are also independent. 
+If you have been reminded that you have only a SLAC Unix account.
+First make sure you can access your SLAC Unix account.  Please see these links if you do not recall your [SLAC Unix account password](#Reset-your-SLAC-Unix-account-Password) or need to complete the [annual SLAC CyberSecurity training](#How-to-complete-the-annual-SLAC-CyberSecurity-Training). Once you have access to your SLAC Unix account, you can proceed with these instructions which will guide you through creating a new SLAC Windows Single Sign On (SSO) account which will have the same username as your SLAC Unix account. The passwords on the two accounts are independent. 
+
 
 * Create a SLAC Windows account by visiting this site: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
     * Log in with your SLAC Unix credentials  (if you have forgotten your password or it has expired, [see these instructions](#Reset-your-SLAC-Unix-account-Password))
