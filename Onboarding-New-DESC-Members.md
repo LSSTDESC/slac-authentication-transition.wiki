@@ -3,7 +3,7 @@ After you receive your Welcome Letter from DESC, you should expect to receive an
 To reduce the chances of missing this email, please do the following:
 
 * Whitelist the domain slac.stanford.edu in your email application
-* Search for email with the subject: "Collaborator Invitation to SLAC resources"
+* Search for email with the subject: "Collaborator Invitation to SLAC resources LSST_DESC"
 * If you do not receive this email from SLAC IT within a week of receiving your "DESC Welcome Letter", please reach out on Slack #desc-help or send email to [lsst-desc-help@slac.stanford.edu](mailto:lsst-desc-help@slac.stanford.edu).
 
 Once you receive the email invitation, please follow the instructions carefully. If at any time you have questions, reach out on #desc-help or via email to [lsst-desc-help@slac.stanford.edu](mailto:lsst-desc-help@slac.stanford.edu).
