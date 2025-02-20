@@ -21,7 +21,7 @@ It is understood that the "Non-Federated Registration" process is a big change e
 * The next screen will require filling in your contact details including your country of birth and citizenship.
 <img src="https://github.com/user-attachments/assets/8962e112-cd8a-48b7-80f2-f5069fa3d170" width=50%>
 
-* For SLAC Point of Contact, please input "Heather Kelly". 
+* **For SLAC Point of Contact, please input "Heather Kelly".**
 * In the “Please provide the details of your visit” text box, please enter something like “_I am a member of LSST DESC from [Name of institution] and need a SLAC computing account to access DESC resources hosted at SLAC._”
 * If you choose "Yes" for "Are you a U.S. Citizen?", you will be presented with one final question, answer Yes or No then click Continue
 <img src="https://github.com/user-attachments/assets/f6894e54-b4f7-4179-b1de-cc60908c6f61" width=50%>
