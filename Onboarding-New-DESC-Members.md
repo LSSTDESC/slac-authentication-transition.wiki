@@ -62,7 +62,7 @@ Please note it will take at least one business day for the SLAC Confluence admin
 
 If you were not able to find a federated login that is acceptable to SLAC, you will need to register for a SLAC Computing account.  There will be a web link in the first email you received that is used to initiate this process. It will take several weeks for you to receive a new SLAC Computing account.
 
-#### Step 4: Rename Confluence/Jira Username to SLAC Username  **Only Do this if you completed Step 3**
+#### Step 4: Rename Confluence/Jira Username to SLAC Username  **Only Do this if you are not a new DESC Member**
 
 Login to SLAC Confluence using the same Federated Login you used in Step 1: https://confluence.slac.stanford.edu/
 If successful, you’re done! 
