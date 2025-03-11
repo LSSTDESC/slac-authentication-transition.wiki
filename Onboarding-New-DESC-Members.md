@@ -48,13 +48,11 @@ When you have completed this step successfully you should see (if you do not see
 
 Once you click Submit and see the "Thank you for accepting the invitation" message, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be told to complete Step 2 (rename). 
 
-#### Step 2  Log into SLAC Confluence using your Federated Username
+#### Step 2  Wait for Confirmation
 
-Login to SLAC Confluence using the same Federated Login you used in Step 1: https://confluence.slac.stanford.edu/
-If successful, you’re done! 
+You will receive a confirmation from Heather Kelly (heather@slac.stanford.edu) to let you know that your account has been set up for SLAC Confluence.  Please note it will take at least one business day for the SLAC Confluence administrators to grant you access to the DESC Confluence space.
 
-Please note it will take at least one business day for the SLAC Confluence administrators to grant you access to the DESC Confluence space: https://confluence.slac.stanford.edu/display/LSSTDESC/Home
-
+Once you receive that confirmation email, please test logging into DESC Confluence (https://confluence.slac.stanford.edu/display/LSSTDESC/Home) using the same Federated Login you used in Step 1. 
 
 **If you get to this point - you are done!  No need to move on to Steps 3 or 4.**
 
