@@ -10,8 +10,6 @@ First make sure you can access your SLAC Unix account.  Please see these links i
     * Log in with your SLAC Unix credentials  (if you have forgotten your password or it has expired, [see these instructions](#Reset-your-SLAC-Unix-account-Password))
     * You may already have a windows account (I make mistakes!), and if so, the web page will display this message:
 <img src="https://github.com/user-attachments/assets/fa717862-3b28-450b-9399-47c1f5193dca" width=75%>
-        
-If you have a SLAC Windows account and know the password, then you may be all set!  Please proceed to test logging into SLAC Confluence using ["Federated Identity"](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Computing-Accounts-(Unix-and-or-Windows-SSO)#how-to-log-into-slac-web-applications-using-federated-identity)
 
 If SLAC reports you already have a Windows account and you do not know the password, please call SLAC IT to reset your password Mon - Fri 7a - 6p Pacific +1 650 926 4357 or [open a ticket by visiting this site.](https://slacprod.servicenowservices.com/it_services?id=services&sys_id=be4fb5851b37f4109317a7dbe54bcb0f).
 
