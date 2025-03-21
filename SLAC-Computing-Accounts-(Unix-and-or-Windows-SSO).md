@@ -30,6 +30,7 @@ Otherwise, click "Create SSO Account"
 * Test logging into a SLAC site that is not Confluence such as [SLAC Intranet/SLAC Today](https://intranet.slac.stanford.edu/) using your SLAC credentials.
 * The first time you log in via federated identity, you will likely be prompted to set up Duo two-factor authentication.  Details about two-factor authentication at SLAC are available: https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173
  
+**If you previously had an external SLAC Crowd account to access the DESC Confluence space, you still need to do a "rename" as part of the SLAC invitation process [described here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki#step-2--rename-confluencejira-username-to-federated-username)**
 
 ### How to log into SLAC web applications using your SLAC Federated Identity
 
