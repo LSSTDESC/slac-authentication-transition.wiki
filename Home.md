@@ -120,10 +120,9 @@ Once you complete the invitation process, you should test logging into SLAC Conf
 Please be aware that PubDB is updated 6 times a day with the new usernames so that DESC members can log in.  Please wait a few hours and then try to log into PubDB.
 
 When you visit a SLAC web application such as the [DESC space in SLAC Confluence](https://confluence.slac.stanford.edu/display/LSSTDESC/Home) and click "Log in", you will see a login screen:
-<img src="https://github.com/user-attachments/assets/aff40d5c-1cca-4b8c-853b-568d6ceea491" width=50%>
+<img src="https://github.com/user-attachments/assets/552b59eb-07fb-4527-906b-b694aa98ed9f" width=40%>
 
-Click "Federated Identity"
 
-On the next screen, find your institution by using the text box at the bottom where it says "Enter Identity Provider Here", click the institution's name and provide your credentials. You will use the same username and password you would normally use at your institution.
+Find your institution by using the text box at the bottom where it says "Enter Identity Provider Here", click the institution's name and provide your credentials. You will use the same username and password you would normally use at your institution.
 
 If all is well, you should be logged into SLAC Confluence and see your username displayed in the top right of the screen.
