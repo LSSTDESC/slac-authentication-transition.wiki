@@ -33,12 +33,10 @@ Otherwise, click "Create SSO Account"
 ### How to log into SLAC web applications using your SLAC Federated Identity
 
 When you visit a SLAC web application such as the [DESC space in SLAC Confluence](https://confluence.slac.stanford.edu/display/LSSTDESC/Home) and click "Log in", you will see a login screen:
-<img src="https://github.com/user-attachments/assets/aff40d5c-1cca-4b8c-853b-568d6ceea491" width=50%>
 
-Click "Federated Identity"
+<img src="https://github.com/user-attachments/assets/552b59eb-07fb-4527-906b-b694aa98ed9f" width=40%>
 
-On the next screen, click on "SLAC Login" and log in using your SLAC Windows SSO credentials.
-<img src="https://github.com/user-attachments/assets/552b59eb-07fb-4527-906b-b694aa98ed9f" width=50%>
+click on "SLAC Login" and log in using your SLAC Windows SSO credentials.
 
 If this is the first time you have logged in using your SLAC Windows credentials, you may be prompted to set up DUO for two-factor authentication.  Details about Duo and two-factor authentication at SLAC are available [on this web page](https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173)
 
