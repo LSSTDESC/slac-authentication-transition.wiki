@@ -92,11 +92,13 @@ You have registered you institutional credentials with SLAC and from now on, you
 
 #### Step 3  Non-Federated Registration - **Only move on to this step if you were unable to successfully complete Steps 1 and 2.**
 
-If you were not able to find a federated login that is acceptable to SLAC, you will need to register for a SLAC Computing account.  There will be a web link in the first email you received that is used to initiate this process. 
+This process is changing.  The new procedure should be available the week of April 21, 2025.  Please reach out to lsst-desc-help@slac.stanford.edu with any questions.
 
-There is [documentation available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Non%E2%80%90Federated-Registration-Process) to help those applying for SLAC Computing accounts. 
+~~If you were not able to find a federated login that is acceptable to SLAC, you will need to register for a SLAC Computing account.  There will be a web link in the first email you received that is used to initiate this process.~~
 
-Once you obtain a new SLAC Computing Account you will need to return to Step 4 to "rename" your old SLAC Confluence/Crowd account to your new SLAC credentials. 
+~~There is [documentation available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/Non%E2%80%90Federated-Registration-Process) to help those applying for SLAC Computing accounts.~~ 
+
+~~Once you obtain a new SLAC Computing Account you will need to return to Step 4 to "rename" your old SLAC Confluence/Crowd account to your new SLAC credentials.~~ 
 
 #### Step 4: Rename Confluence/Jira Username to SLAC Username  **Only Do this if you completed Step 3**
 
