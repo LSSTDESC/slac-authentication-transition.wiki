@@ -2,7 +2,7 @@
 
 Those without SLAC-approved federated identities or an existing SLAC Computing account, can create a SLAC Guest account to access DESC resources at SLAC.
 
-Please check to see if you still have the email SLAC IT sent you back in October with the subject line:  "**Action needed to continue accessing SLAC resources**". If you cannot find that email, please send email to lsst-desc-help@slac.stanford.edu and we can have SLAC resend it. 
+Please check to see if you still have the email SLAC IT sent you back in October with the subject line:  "**_Action needed to continue accessing SLAC resources_**". If you cannot find that email, please send email to lsst-desc-help@slac.stanford.edu and we can have SLAC resend it. 
 
 Click the link in Step 1, where you will visit a page that looks like this:
 
@@ -34,26 +34,26 @@ Click the link in the email to set your password in the web form.  When you are 
 
 You will receive an email from slac-iam@slac.stanford.edu with the subject line:”_**New Account Activated**_”.
 
-You should then be given the opportunity to log in using your SLAC Guest account credentials.
+Next, return to the original email from SLAC with the subject: "**_Action needed to continue accessing SLAC resources_**" and click that first link in Step 1 again.  Choose "SLAC Guest" as your Identity Provider and log in with your new SLAC Guest credentials.  
 
-The first time you log in with your SLAC Guest credentials, will be prompted to set up Two-Factor Authentication (2FA):
+The first time you log in with your SLAC Guest credentials, you will be prompted to set up Two-Factor Authentication (2FA):
 
 <img src="https://github.com/user-attachments/assets/a46d545d-df81-4fea-a0b9-e3ac12bfead1" width=50%>
 
-SLAC recommends Duo Mobile to ensure future compatibility with SLAC requirements for 2FA.  When you are ready with your 2FA app, click Proceed. The next screen will include a QR code you can scan into your 2FA mobile app. You will then provide the pass code from your 2FA application, enter it in the text box and click **Proceed**.
+SLAC recommends Duo Mobile to ensure future compatibility with SLAC requirements for 2FA.  When you are ready with your 2FA app, click **Proceed**. The next screen will include a QR code you can scan into your 2FA mobile app. You will then provide the pass code from your 2FA application, enter it in the text box and click **Proceed**.
 
-Next, return to the original email from SLAC with the subject: "**Action needed to continue accessing SLAC resources**" and click that first link in Step 1 again.  Choose "SLAC Guest" as your Identity Provider and log in with your new SLAC Guest credentials.  Once you have done that successfully, click "**Continue**".  This will cause a new email with the subject: "**Invitation to join SLAC Identity Portal**" to be sent to you.
+Once you have completed the log in process, click "**Continue**".  This will cause a new email with the subject: "**_Invitation to join SLAC Identity Portal_**" to be sent to you.
 
-The email with Subject: **Invitation to join SLAC Identity Portal" will include a web link that you should click to open another web form
+The email with Subject: **_Invitation to join SLAC Identity Portal_**" will include a web link that you should click to open another web form.
 
 Please note - this link expires when it is clicked, you can only visit this link once.
 
-You must complete all of the following steps, through clicking the "Submit" button. Otherwise, the process is aborted and we have to ask SLAC IT to reset your SLAC Identity Portal registration.
+You must complete all of the following steps, through clicking the "**Submit**" button. Otherwise, the process is aborted and we have to ask SLAC IT to reset your SLAC Identity Portal registration.
 
-* click Accept, then continue and agree to the SLAC "Terms and Conditions" by doing the following:
-    * Click "Review Terms and Conditions"
-    * Click "I Agree"
-    * Click "Submit"
+* click **Accept**, then continue and agree to the SLAC "Terms and Conditions" by doing the following:
+    * Click "**Review Terms and Conditions**"
+    * Click "**I Agree**"
+    * Click "**Submit**"
 
 When you have completed this step successfully you should see (if you do not see this screen, something has gone wrong): 
 
@@ -61,8 +61,8 @@ When you have completed this step successfully you should see (if you do not see
 
 Once you click Submit and see the "Thank you for accepting the invitation" message, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be told to complete Step 2 (rename).
 
-**Step 2**
-Return to the original email with the subject line: "**Action needed to continue accessing SLAC resources**"
+### **Step 2**
+Return to the original email with the subject line: "**_Action needed to continue accessing SLAC resources_**"
 
 This step requires that you know your external SLAC Crowd account username and password. If you need to reset your SLAC Crowd password, please send an email to [apps-admin@slac.stanford.edu](mailto:apps-admin@slac.stanford.edu).
 
@@ -70,10 +70,12 @@ When you click the web link for Step 2, you will open a web form.
 * Check to see if your SLAC Guest username appears to the right of "Your New Username" or if you see "Login to an Identity Provider" 
     * If you see "Login to an Identity Provider", click it and log into your SLAC Guest account.
 * To the right of "SLAC Confluence/Jira Existing Password" you should see your old SLAC external Crowd/Confluence username, if not, type it in
-* Next Provide your password associated with your old SLAC external Crowd/Confluence username, this should be the last time you will need this account. If you have forgotten your old external SLAC Crowd/Confluence username or password, please email apps-admin@slac.stanford.edu and lsst-desc-help@slac.stanford.edu.
-* Click "Change Username" at the bottom of the form.
+* Next Provide your password associated with your old SLAC external Crowd/Confluence username, this should be the last time you will need this account. If you have forgotten your old external SLAC Crowd/Confluence username or password, please email apps-admin@slac.stanford.edu
+* Click "**Change Username**" at the bottom of the form.
 * **Please wait one full minute for the rename process to complete**
 <img src="https://github.com/user-attachments/assets/43c74e23-9d32-4f76-b665-3a5e13c4c8ea" width=70%>
+
+**That's it, you should be all set to log into SLAC Confluence!**
 
 ## Logging into SLAC Confluence
 
