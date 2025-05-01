@@ -18,28 +18,46 @@ Click "**Create Account**".
 
 <img src="https://github.com/user-attachments/assets/04d4aa06-d3fa-4e11-97cf-903a6a049a34" width=70%>
 
-Fill in the form and click “**Create**". Make sure to enter your email address correctly with no typos. You can use any valid email address.  Preferably, this should be permanent email account that you foresee having access to for a long time, such as gmail.  Your email address will be your SLAC Guest account username.
+Fill in the form, including the checkbox, and click “**Create**". Make sure to enter your email address correctly with no typos. You can use any valid email address.  Preferably, this should be a permanent email account that you foresee having access to for a long time, such as gmail.  Your email address will be your SLAC Guest account username.
 
 Once you click "**Create**", you should see:
 
 <img src="https://github.com/user-attachments/assets/0a82945a-8aab-4207-a688-f3a7acf1b06c" width=70%>
 
-You will then receive an email from slac-iam@slac.stanford.edu with the subject “_**New Account Activation**_”
+You will then receive an email at the address you provided from slac-iam@slac.stanford.edu with the subject “_**New Account Activation**_”
 
-Click the link in the email to set your password in the web form.  When you are finished, click "**Continue**".
+Click the link in the email to set your password in the web form.  
+
+<img src="https://github.com/user-attachments/assets/4b5ff2eb-98c4-4d47-9640-cb9d54cedbe7" width=70%>
+
+
+When you are finished setting the password, click "Activate Account" and the following screen should appear and an email from slac-iam@slac.stanford.edu with the subject line:”_**Account Activated**_” will be sent to you.:
+
 
 <img src="https://github.com/user-attachments/assets/1b77a5af-7c25-4fc2-977e-992f1fdbaea8" width=70%>
 
-You will receive an email from slac-iam@slac.stanford.edu with the subject line:”_**New Account Activated**_”.
+Click "**Continue**".
 
-**Once you have created your account, it will take SLAC up to two business days to enable your access to the DESC space on SLAC Confluence.  You will be notified by email once you Confluence access is ready.**
+You will be brought to a login screen, enter your new SLAC Guest account username (the email you provided when you created the account) and the password you just set:
 
-The next time you log into SLAC Confluence using your SLAC Guest account credentials, you will be prompted to set up Two-Factor Authentication (2FA):
+<img src="https://github.com/user-attachments/assets/72e0ca01-9f57-4fdc-81f2-cae4e3df983f" width=70%>
+
+You will be prompted to set up Two-Factor Authentication (2FA):
 
 <img src="https://github.com/user-attachments/assets/a46d545d-df81-4fea-a0b9-e3ac12bfead1" width=50%>
 
-SLAC recommends Duo Mobile to ensure future compatibility with SLAC requirements for 2FA.  When you are ready with your 2FA app, click Proceed. The next screen will include a QR code you can scan into your 2FA mobile app. You will then provide the pass code from your 2FA application, enter it in the text box and click Proceed.
+SLAC recommends Duo Mobile to ensure future compatibility with SLAC requirements for 2FA.  When you are ready with your 2FA app, click Proceed. 
+* The next screen will include a QR code you can scan into your 2FA mobile app. 
+* You will then provide the pass code from your 2FA application, enter it in the text box and click Proceed.
 
+You will be brought back to the initial web form when you started the SLAC Invitation process 
+
+![image](https://github.com/user-attachments/assets/1829ce8e-61ea-4025-bbee-19f31d729d0b)
+
+You should see you new SLAC Guest account username (your email) and your Invitation ID 
+
+
+**Once you have created your account, it will take SLAC up to two business days to enable your access to the DESC space on SLAC Confluence.  You will be notified by email once you Confluence access is ready.**
 
 ## Logging into SLAC Confluence
 
