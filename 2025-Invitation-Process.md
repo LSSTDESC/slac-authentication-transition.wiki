@@ -38,10 +38,13 @@ It will take at least two business days for the SLAC Confluence/Jira administrat
 
 Please note, it is very tedious to work with the drop-down menu of identity providers. Try using the text search if possible.
 
+* If you cannot find an institution in the list where you have credentials, you will need to [create a SLAC Guest Account and follow the instructions here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Guest-Accounts)
+
 * If you find your institution, select it, and try to log in with your institutional credentials. Use you institution username. Below is an example using "Northeastern University:
 
 ![image](https://github.com/user-attachments/assets/f8b60725-15bb-4b0f-b8fb-63d06e725941)
 
+* If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message. If this happens, start over and [create a SLAC Guest Account.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Guest-Accounts)
 
 * If your login is successful you will be brought back to the "Login to your Identity Provider web form and you will see a "Congratulations! you have completed federated login and Step 1 in the email instructions!" message.  Your username and Invitation ID should also be populated:
 
@@ -52,10 +55,11 @@ Click Continue to proceed with the rest of the SLAC registration process and you
 
 You will receive an email with the subject line: "**You have been invited to join the SLAC Identity Portal**".  This message will be sent to the same email address where you received the first invitation message from SLAC.
 
-Click the link in that message.
+* Click the link in that message.
+
 ![image](https://github.com/user-attachments/assets/f583622e-0582-4f17-919c-721a6f3911a4)
 
-Click "Accept"
+* Click "Accept"
 
 ![FedInvitataionForExtId](https://github.com/user-attachments/assets/abad6390-6a9e-4fcf-8613-41b569f6a6f7)
 
@@ -68,9 +72,7 @@ You will see the following and receive an email with the subject: **"Initial reg
 
 
 
-
-** Click the Continue button
-** If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message. IF this happens, start over and create a SLAC Guest account.
+**Once you have created your account, it will take SLAC up to two business days to enable your access to the DESC space on SLAC Confluence. You will be notified by email once your Confluence access is ready.**
 
 
 
