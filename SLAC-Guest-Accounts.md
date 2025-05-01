@@ -54,7 +54,9 @@ You will be brought back to the initial web form when you started the SLAC Invit
 
 ![image](https://github.com/user-attachments/assets/1829ce8e-61ea-4025-bbee-19f31d729d0b)
 
-You should see you new SLAC Guest account username (your email) and your Invitation ID 
+You should see a message: "**Congratulations! you have completed federated login and Step 1 in the email instructions!**"
+
+You should also see you new SLAC Guest account username (your email) and your Invitation ID, if not you should fill these in.   
 
 
 **Once you have created your account, it will take SLAC up to two business days to enable your access to the DESC space on SLAC Confluence.  You will be notified by email once you Confluence access is ready.**
