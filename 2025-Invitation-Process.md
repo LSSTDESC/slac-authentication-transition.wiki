@@ -57,6 +57,15 @@ Click the link in that message.
 
 Click "Accept"
 
+![FedInvitataionForExtId](https://github.com/user-attachments/assets/abad6390-6a9e-4fcf-8613-41b569f6a6f7)
+
+* Click on "Review Terms and Conditions", we suggest reading it and then click **Ok**
+* Then check "I Agree" and click "**Submit**"
+
+You will see the following and receive an email with the subject: **"Initial registration completed"** 
+
+![ThankYouPage](https://github.com/user-attachments/assets/a8282cb6-2b25-458c-a5cf-80842ab4dc81)
+
 
 
 
@@ -64,12 +73,4 @@ Click "Accept"
 ** If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message. IF this happens, start over and create a SLAC Guest account.
 
 
-
-
-
-"Invitation to register with SLAC".  The invitation link expires in 7 days.
-
-![image](https://github.com/user-attachments/assets/9a8db74a-e115-43a7-ab77-b7d6f4d6ee6f)
-
-Click "Accept"
 
