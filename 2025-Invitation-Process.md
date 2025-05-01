@@ -43,7 +43,23 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
 ![image](https://github.com/user-attachments/assets/f8b60725-15bb-4b0f-b8fb-63d06e725941)
 
 
-** If your login is successful, you will see a "Congratulations!" message on the web form. 
+* If your login is successful you will be brought back to the "Login to your Identity Provider web form and you will see a "Congratulations! you have completed federated login and Step 1 in the email instructions!" message.  Your username and Invitation ID should also be populated:
+
+![image](https://github.com/user-attachments/assets/2943c0d2-b4f3-4fd0-bd7b-78ed1cfdc66b)
+
+Click Continue to proceed with the rest of the SLAC registration process and you will see a new message:
+![image](https://github.com/user-attachments/assets/faf7246b-b822-4666-9c51-e6a63dab8a4c)
+
+You will receive an email with the subject line: "**You have been invited to join the SLAC Identity Portal**".  This message will be sent to the same email address where you received the first invitation message from SLAC.
+
+Click the link in that message.
+![image](https://github.com/user-attachments/assets/f583622e-0582-4f17-919c-721a6f3911a4)
+
+Click "Accept"
+
+
+
+
 ** Click the Continue button
 ** If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message. IF this happens, start over and create a SLAC Guest account.
 
