@@ -1,4 +1,57 @@
-You will receive an email with the subject: "Invitation to register with SLAC".  The invitation link expires in 7 days.
+You will receive an email with the subject: "Collaborator Invitation to SLAC resources (LSST-DESC)". The contents of this email will look like this:
+```
+Dear Collaborator,
+
+You have been invited to collaborate with SLAC. Please be sure to keep this message until you have completed the steps.
+
+Your unique Invitation ID is included below. Keep it safe. This code is unique to you and must be used throughout this process.
+
+Invitation ID: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+Step 1: Federated Login (Recommended)
+Visit this link to log into an Identity Provider: https://identity.slac.stanford.edu/registry/uncrowd/invite.php?invite_id=xxxxxxxxxxxx
+Enter your Invitation ID if it is not already filled in.
+You will likely not have a SLAC/Stanford account (your Confluence/Jira account is not a SLAC account) so you will want to search for your institution where it says "Enter Identity Provider Name" near the bottom of the page and then select it to login.
+
+If you are unable to locate your home institution then you should consider using a SLAC Guest account by searching for SLAC Guest. A SLAC Guest account allows you to use any working email account along with Two Factor authentication to be used for accessing SLAC Confluence/Jira and other applications. Instructions for creating and using a SLAC Guest account are at https://it.slac.stanford.edu/support/KB0013037.
+
+If you are successful you will have seen a "Thank you" web page, continue to Step 2.
+
+Step 2: Wait for Confirmation
+Your SLAC Point of Contact will reach out to you via email to inform you that your access to SLAC Confluence/Jira is ready. Once you have received that confirmation, login to SLAC Confluence using the same federated login you used in Step 1: https://confluence.slac.stanford.edu/
+You're done!
+It will take at least two business days for the SLAC Confluence/Jira administrators to assign your access to the appropriate resources in SLAC Confluence/Jira.
+```
+
+## Step 1
+* Click on the link provided in the email
+* Enter your Invitation ID (provided in the email) if it is not already filled in.
+
+![image](https://github.com/user-attachments/assets/466d7f2a-1bf1-471a-a00d-3a941445da39)
+
+* Enter your Invitation ID (provided in the email) if it is not already filled in. 
+* Click **----->>   Login to an Identity Provider   <<-----**
+
+![image](https://github.com/user-attachments/assets/06a2708a-4732-4d1b-97fa-d292fd59bc97)
+
+* See the textbox at the bottom of the page where it says "**Enter Identity Provider Name**" to search for your institution/affiliation. This institution will most likely be your home institution, but it could be another institution that you are associated with.
+
+Please note, it is very tedious to work with the drop-down menu of identity providers. Try using the text search if possible.
+
+* If you find your institution, select it, and try to log in with your institutional credentials. Use you institution username. Below is an example using "Northeastern University:
+
+![image](https://github.com/user-attachments/assets/f8b60725-15bb-4b0f-b8fb-63d06e725941)
+
+
+** If your login is successful, you will see a "Congratulations!" message on the web form. 
+** Click the Continue button
+** If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message. IF this happens, start over and create a SLAC Guest account.
+
+
+
+
+
+"Invitation to register with SLAC".  The invitation link expires in 7 days.
 
 ![image](https://github.com/user-attachments/assets/9a8db74a-e115-43a7-ab77-b7d6f4d6ee6f)
 
