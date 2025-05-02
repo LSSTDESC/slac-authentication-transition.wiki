@@ -2,7 +2,7 @@
 
 Those without SLAC-approved federated identities or an existing SLAC Computing account, can create a SLAC Guest account to access DESC resources at SLAC.
 
-When you receive an email from SLAC IT with the subject: ***Collaborator Invitation to SLAC resources***.  Click the link in Step 1, where you will visit a page that looks like this:
+When you receive an email from SLAC IT with the subject: ***Collaborator Invitation to SLAC resources (LSST-DESC)***.  Click the link in Step 1, where you will visit a page that looks like this:
 
 <img src="https://github.com/user-attachments/assets/2d133c93-0ad4-4f54-997d-bb20ee5d89f1" width=70%>
 
