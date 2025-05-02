@@ -63,7 +63,7 @@ Please note, it is very tedious to work with the drop-down menu of identity prov
 
 <img src="https://github.com/user-attachments/assets/2943c0d2-b4f3-4fd0-bd7b-78ed1cfdc66b" width=70%>
 
-Click Continue to proceed with the rest of the SLAC registration process and you will see a new message:
+Click "**Continue**" to proceed with the rest of the SLAC registration process and you will see a new message:
 <img src="https://github.com/user-attachments/assets/faf7246b-b822-4666-9c51-e6a63dab8a4c" width=70%>
 
 You will receive an email with the subject line: "**You have been invited to join the SLAC Identity Portal**".  This message will be sent to the same email address where you received the first invitation message from SLAC.
