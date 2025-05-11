@@ -64,7 +64,8 @@ You will see the following and receive an email with the subject: **"Initial reg
 Once you click Submit and see the "Thank you for accepting the invitation" message, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be told to complete Step 2 (rename).
 
 ### **Step 2**
-Return to the original invitation email with the subject line: "**_Action needed to continue accessing SLAC resources (LSST-DESC)_**"
+Return to the invitation email you received recently with the subject line: "**_Action needed to continue accessing SLAC resources (LSST-DESC)_**"  
+#### _**The above refers to the email invitation you received recently in May 2025, NOT the old one from October 2024.**_
 
 This step requires that you know your old SLAC Crowd account username and password. If you need to reset your SLAC Crowd password, please send an email to [apps-admin@slac.stanford.edu](mailto:apps-admin@slac.stanford.edu).
 
