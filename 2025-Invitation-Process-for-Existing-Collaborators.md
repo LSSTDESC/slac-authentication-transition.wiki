@@ -28,13 +28,13 @@ Those DESC members who have not yet registered a federated identity will receive
 
 Please note, it is very tedious to work with the drop-down menu of identity providers. Try using the text search if possible.
 
-* _**If you cannot find an institution in the list where you have credentials, you will need to [create a SLAC Guest Account and follow the instructions here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Guest-Accounts)**_
+* _**If you cannot find an institution in the list where you have credentials, you will need to [create a SLAC Guest Account and follow the instructions here.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Guest-Accounts-for-Existing-Collaborators)**_
 
 * If you find your institution, select it, and try to log in with your institutional credentials. Use you institution username. Below is an example using "Northeastern University:
 
 <img src="https://github.com/user-attachments/assets/f8b60725-15bb-4b0f-b8fb-63d06e725941" width=70%>
 
-* _**If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message. If this happens, start over and [create a SLAC Guest Account.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Guest-Accounts)**_
+* _**If your SLAC-recognized federated institution does not provide the required set of attributes required to authenticate with SLAC, you will see an error message. If this happens, start over and [create a SLAC Guest Account.](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-Guest-Accounts-for-Existing-Collaborators)**_
 
 * If your login is successful you will be brought back to the "Login to your Identity Provider" web form and you will see a "**Congratulations! you have completed federated login and Step 1 in the email instructions!**" message.  Your username and Invitation ID should also be populated:
 
