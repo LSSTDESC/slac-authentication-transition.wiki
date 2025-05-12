@@ -1,6 +1,6 @@
 ## Setting up a SLAC Guest account
 
-Those without SLAC-approved federated identities or an existing SLAC Computing account, can create a SLAC Guest account to access DESC resources at SLAC.
+Those without a SLAC-approved federated identity, can create a SLAC Guest account to access DESC resources at SLAC.
 
 When you receive an email from SLAC IT with the subject: ***Collaborator Invitation to SLAC resources (LSST-DESC)***.  Click the link in Step 1, where you will visit a page that looks like this:
 
@@ -78,8 +78,7 @@ You will see the following and receive an email with the subject: **"Initial reg
 
 <img src="https://github.com/user-attachments/assets/a8282cb6-2b25-458c-a5cf-80842ab4dc81" width=70%>
 
-### **Once you have created your account, it will take SLAC up to two business days to enable your access to the DESC space on SLAC Confluence. You will be notified by email once your Confluence access is ready.**
-
+#### **Once you click Submit and see the "Thank you for accepting the invitation" message, you will receive another email from the SLAC Registry Service confirming your initial registration has been completed and you will be told to [complete Step 2 (rename)](https://github.com/LSSTDESC/slac-authentication-transition/wiki/2025-Invitation-Process-for-Existing-Collaborators#step-2).**
 
 ## Logging into SLAC Confluence with a SLAC Guest Account
 
