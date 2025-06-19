@@ -65,7 +65,6 @@ Once you click Submit and see the "Thank you for accepting the invitation" messa
 
 ### **Step 2**
 Return to the invitation email you received recently with the subject line: "**_Action needed to continue accessing SLAC resources (LSST-DESC)_**"  
-#### _**The above refers to the email invitation you received recently in May 2025, NOT the old one from October 2024.**_
 
 This step requires that you know your old SLAC Crowd account username and password. If you need to reset your SLAC Crowd password, please send an email to [apps-admin@slac.stanford.edu](mailto:apps-admin@slac.stanford.edu).
 
