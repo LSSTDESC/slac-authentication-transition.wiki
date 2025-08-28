@@ -18,6 +18,13 @@ No, NERSC credentials are not an acceptable federated identity.
 
 If you have SLAC credentials (a SLAC Windows Single Sign On account), you need to use those to do SLAC federated login. SLAC will only allow you to register one set of credentials.  If you do not have SLAC credentials you can register any **SLAC-recognized** federated identity you have access to.  Once you register those credentials with SLAC during this transition, you will need to continue using those same credentials any time you need to authenticate to for SLAC Confluence and/or PubDB. 
 
+## I am changing institutions, what should I do?
+
+If you will be losing the credentials associated with your old institution and your registered those credentials with SLAC for federated login, there are steps you can take.  
+If you already lost your old credentials, please see the next FAQ.
+If you still have your old credentials AND have your new institutional credentials which as recognized by SLAC, you can link your existing identity at SLAC with your new credentials.
+
+
 ## What if I change institutions and I lose the credentials I registered with SLAC for federated login?
 
 Please reach out on Slack #desc-help or send email to [lsst-desc-help@slac.stanford.edu](mailto:lsst-desc-help@slac.stanford.edu).
