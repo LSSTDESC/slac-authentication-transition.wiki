@@ -1,6 +1,6 @@
 # SLAC Authentication Transition 2025 for Existing DESC Collaborators
 
-As announced in October, 2024, SLAC has updated how we authenticate into web resources such as SLAC Confluence and the DESC Publication Database (PubDB).  To access these resources, DESC members now need to register a SLAC-recognized Federated Identity, an existing SLAC Windows account or create a SLAC Guest Account.  Most DESC members do not have SLAC Windows accounts. 
+As announced in October, 2024, SLAC has updated how we authenticate into web resources such as SLAC Confluence and the DESC Publication Database (PubDB).  To access these resources, DESC members now need to register a SLAC-recognized Federated Identity, an existing SLAC Windows account or create a SLAC Guest Account.  Most DESC members do not have SLAC Windows accounts. If you do, please reach out to lsst-desc-help@slac.stanford.edu if you are unable to log into the DESC area on SLAC Confluence. 
 
 ## FAQ
 
