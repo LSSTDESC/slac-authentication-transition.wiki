@@ -11,7 +11,12 @@
 **Please note that SLAC will use the email they have on record which is not necessarily the same as the email you have stored in the DESC member database. If you have a change of email, it is important to alert SLAC IT Help**
 
 
-### What to do if your Windows account is deactivated or Password Needs Reset?
+### What to do if your Windows account is deactivated?
+
+SLAC will deactivate your account if you do not log into a SLAC website (such as Confluence or PubDB) at least once every 60 days.  SLAC will send an email reminder to the email address they have associated with your account with the subject: "**ACTION REQUIRED: Log in to your SLAC account**”.  This is not necessarily the email address you have stored in your DESC member database entry.
+If your SLAC Windows account is deactivated, you can reactivate it by visiting this web form: [https://identity.slac.stanford.edu/reactivate](https://identity.slac.stanford.edu/reactivate)
+
+### What to do if your Windows account needs a Password Needs Reset?
 
 The easiest path is to call SLAC IT Service Desk (650) 926-4357(HELP) open 7a - 6p Pacific Monday through Friday or open a chat [from this page](https://it.slac.stanford.edu/support) Monday through Friday 8a - 5p Pacific. SLAC IT will re-enable your account and provide you a temporary password over the phone/chat. If you cannot call or chat with SLAC IT, please open a ticket with SLAC IT Help by using this [web form](https://slacprod.servicenowservices.com/it_services?id=services&sys_id=be4fb5851b37f4109317a7dbe54bcb0f).  You will not be able to login, but can submit the ticket as a guest.  In your message, note that you are a LSST DESC member and provide your username. If you are unable to get a response from SLAC IT, please post on Slack #desc-help or send email to lsst-desc-help@slac.stanford.edu. DESC Operations will open a ticket for you with SLAC IT to re-activate your account.
 
