@@ -1,6 +1,6 @@
 This page describes what to do if you have registered your SLAC-recognized federated login, but now you are moving to another institution and losing your credentials associated with your old institution.  
 
-## You still have access to you old credentials
+## You still have access to your old credentials
 
 You need access to both your old and new institutional credentials to updated your account with SLAC.
 
