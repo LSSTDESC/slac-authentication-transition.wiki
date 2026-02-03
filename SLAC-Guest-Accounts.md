@@ -111,3 +111,16 @@ Click "**Forgot Password?**"
 
 Provide the SLAC Guest account username, which is the email you used when creating the account, and then click "**Send Email**".
 
+## Resetting Two Factor Authentication
+
+While not officially supported, we may be able to work with SLAC IT to reset your 2FA if you lose access to your authenticator application. Please reach out to #desc-help or lsst-desc-help@slac.stanford.edu if you need help with 2FA.
+
+Once you have received notice that you can reset 2FA, please log into your SLAC Guest account following the [instructions above.](#Logging-into-SLAC-Confluence-with-a-SLAC-Guest-Account)
+
+You will be prompted to set up Two-Factor Authentication (2FA):
+
+<img src="https://github.com/user-attachments/assets/a46d545d-df81-4fea-a0b9-e3ac12bfead1" width=50%>
+
+SLAC recommends Duo Mobile to ensure future compatibility with SLAC requirements for 2FA.  When you are ready with your 2FA app, click Proceed. 
+* The next screen will include a QR code you can scan into your 2FA mobile app. 
+* You will then provide the pass code from your 2FA application, enter it in the text box and click "**Proceed**".
