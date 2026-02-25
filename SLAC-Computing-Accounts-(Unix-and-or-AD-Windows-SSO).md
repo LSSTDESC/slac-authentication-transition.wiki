@@ -1,9 +1,9 @@
-DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  Once you have prepared for the SLAC move to authenticate with federated identity, you will have two accounts with the same username - one Unix account and one Windows account.  [Details about managing a SLAC Windows SSO account are available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-SSO-(Single-Sign-On)-Windows-Accounts). 
+DESC members that are associated with other projects, including Rubin Operations, USDF, commissioning, the LSST camera team, etc, may have a SLAC Unix account. DESC Operations will be reaching out to those with SLAC Unix accounts to provide specific instructions.  Once you have prepared for the SLAC move to authenticate with federated identity, you will have two accounts with the same username - one Unix account and one Windows account.  [Details about managing a SLAC AD/Windows/SSO account are available](https://github.com/LSSTDESC/slac-authentication-transition/wiki/SLAC-SSO-(Single-Sign-On)-Windows-Accounts). 
 
 ### You have only a SLAC Unix account
 
 If you have been reminded that you have only a SLAC Unix account.
-First make sure you can access your SLAC Unix account.  Please see these links if you do not recall your [SLAC Unix account password](#Reset-your-SLAC-Unix-account-Password) or need to complete the [annual SLAC CyberSecurity training](#How-to-complete-the-annual-SLAC-CyberSecurity-Training). Once you have access to your SLAC Unix account, you can proceed with these instructions which will guide you through creating a new SLAC Windows Single Sign On (SSO) account which will have the same username as your SLAC Unix account. The passwords on the two accounts are independent. 
+First make sure you can access your SLAC Unix account.  Please see these links if you do not recall your [SLAC Unix account password](#Reset-your-SLAC-Unix-account-Password) or need to complete the [annual SLAC CyberSecurity training](#How-to-complete-the-annual-SLAC-CyberSecurity-Training). Once you have access to your SLAC Unix account, you can proceed with these instructions which will guide you through creating a new SLAC AD/Windows Single Sign On (SSO) account which will have the same username as your SLAC Unix account. The passwords on the two accounts are independent. 
 
 
 * Create a SLAC Windows account by visiting this site: https://oraweb.slac.stanford.edu/apex/slac/f?p=136
@@ -36,7 +36,7 @@ When you visit a SLAC web application such as the [DESC space in SLAC Confluence
 
 <img src="https://github.com/user-attachments/assets/552b59eb-07fb-4527-906b-b694aa98ed9f" width=40%>
 
-click on "SLAC Login" and log in using your SLAC Windows SSO credentials.
+click on "SLAC Login" and log in using your SLAC AD/Windows SSO credentials.
 
 If this is the first time you have logged in using your SLAC Windows credentials, you may be prompted to set up DUO for two-factor authentication.  Details about Duo and two-factor authentication at SLAC are available [on this web page](https://it.slac.stanford.edu/support/KB0010216#mcetoc_1frvrbjf173)
 
