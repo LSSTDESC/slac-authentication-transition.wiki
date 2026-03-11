@@ -1,6 +1,6 @@
 **SLAC uses "Secure Email" to send new passowords**
 
-These emails are a bit tricky to handle. When sent outside of SLAC the message is encrypted and sent as an attachment. "The recipient must open the message and enter the password that they created when they registered their email address with the Proofpoint Encryption Service." [Details here.](https://slacprod.servicenowservices.com/kb_view.do?sysparm_article=KB0011080)
+These emails are a bit tricky to handle. When sent outside of SLAC the message is encrypted and sent as an attachment. "The recipient must open the message and enter the password that they created when they registered their email address with the Proofpoint Encryption Service." [Details here.](https://slacprod.servicenowservices.com/kb_view.do?sysparm_article=KB0012974)
 
 This password to read the email has nothing to do with your SLAC Crowd, Windows, or Unix account, it is strictly a password used to read these "secure email" messages from SLAC.
 * You will know the message is a "secure email" if you see "Secure" in the subject line.
