@@ -21,7 +21,7 @@ This password to read the email has nothing to do with your SLAC Crowd, Windows,
 
 ## How to Reset Your Secure Email Password
 
-You can submit a request to reset your secure email password if you forget it. You will receive an email that includes a link to reset your password. The email with the link to reset your password expires in 30 minutes and only can be used once.
+You can submit a request to reset your secure email password if you forget it. You will receive an email that includes a link to reset your password. The email with the link to reset your password expires in 30 minutes and only can be used once.  Reference [here](https://slacprod.servicenowservices.com/kb_view.do?sysparm_article=KB0011104)
 
 1. Open the message and click the attachment to download it.
 2. Open the attachment.
