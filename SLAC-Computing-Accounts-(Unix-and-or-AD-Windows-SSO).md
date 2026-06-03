@@ -46,7 +46,7 @@ If you previously had an external SLAC Crowd account to access the DESC Confluen
 ### How to complete the annual SLAC CyberSecurity Training
 
 * Visit: https://slactraining.csod.com/
-    * Click on forgot password and provide your SLAC username. The system will send you an email with a temporary password - just for the training.  This is not a password you will use anywhere else, including in Confluence.  But you should also save this password, because you will need it next year to complete the Cybersecurity training in 2025 🙂
+    * Click on forgot password and provide your SLAC username. The system will send you an email with a temporary password - just for the training.  This is not a password you will use anywhere else, including in Confluence.  But you should also save this password, because you will need it next year to complete the Cybersecurity training 🙂
 * SLAC will send that email with the temp password to the email address they have on file for you.  This is NOT necessarily the same email that DESC has in its member database.  That is a completely separate system.  If you find you do not receive an email with a temp password within 30 minutes, you should call SLAC IT Help +1 650 926 4357 (Monday-Friday, 7a-6p Pacific) and get your email updated in their system so you can complete the CyberSecurity Training. If you have trouble with this reach out on Slack #desc-help or lsst-desc-help@slac.stanford.edu
 * Once you have the training password, go back to: https://slactraining.csod.com/
     * enter your SLAC System ID as the username and provide the temporary password.
