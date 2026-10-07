@@ -42,43 +42,8 @@ You will be brought to a login screen, enter your new SLAC Guest account usernam
 
 <img src="https://github.com/user-attachments/assets/72e0ca01-9f57-4fdc-81f2-cae4e3df983f" width=70%>
 
-You will be prompted to set up Two-Factor Authentication (2FA):
+A verification code will be sent to your email address.  Enter the code into the prompt and click "Confirm" to finish logging in.
 
-<img src="https://github.com/user-attachments/assets/a46d545d-df81-4fea-a0b9-e3ac12bfead1" width=50%>
-
-SLAC recommends Duo Mobile to ensure future compatibility with SLAC requirements for 2FA.  When you are ready with your 2FA app, click Proceed. 
-* The next screen will include a QR code you can scan into your 2FA mobile app. 
-* You will then provide the pass code from your 2FA application, enter it in the text box and click "**Proceed**".
-
-You will be brought back to the initial web form when you started the SLAC Invitation process: 
-
-![image](https://github.com/user-attachments/assets/1829ce8e-61ea-4025-bbee-19f31d729d0b)
-
-You should see a message: "**Congratulations! you have completed federated login and Step 1 in the email instructions!**"
-
-You should also see your new SLAC Guest account username (the email address you provided) and your Invitation ID, if not you should fill these in.   
-
-Click "**Continue**" to proceed with the rest of the SLAC registration process and you will see a new message:
-<img src="https://github.com/user-attachments/assets/faf7246b-b822-4666-9c51-e6a63dab8a4c" width=70%>
-
-You will receive an email with the subject line: "**You have been invited to join the SLAC Identity Portal**".  This message will be sent to the same email address where you received the first invitation message from SLAC.
-
-* Click the link in that email.
-
-<img src="https://github.com/user-attachments/assets/f583622e-0582-4f17-919c-721a6f3911a4" width=40%>
-
-* Click "**Accept**"
-
-<img src="https://github.com/user-attachments/assets/abad6390-6a9e-4fcf-8613-41b569f6a6f7" width=70%>
-
-* Click on "**Review Terms and Conditions**", we suggest reading it and then click **Ok**
-* Then check "**I Agree**" and click "**Submit**"
-
-You will see the following and receive an email with the subject: **"Initial registration completed"** 
-
-<img src="https://github.com/user-attachments/assets/a8282cb6-2b25-458c-a5cf-80842ab4dc81" width=70%>
-
-### **Once you have created your account, it will take SLAC up to two business days to enable your access to the DESC space on SLAC Confluence. You will be notified by email once your Confluence access is ready.**
 
 
 ## Logging into SLAC Confluence with a SLAC Guest Account
@@ -92,7 +57,7 @@ Point your web browser to: https://confluence.slac.stanford.edu/display/LSSTDESC
 
 <img src="https://github.com/user-attachments/assets/1d924b8a-44b4-4e69-bda3-6ec27abb068a" width=50%>
 
-Provider your SLAC Guest username and password and click "**Login**".
+Provider your SLAC Guest username and password and click "**Sign In**".  A verification code will be sent to your email address. Enter the code into the prompt and click "Confirm" to finish logging in.
 
 ## Forgotten Password for SLAC Guest Accounts
 
@@ -111,16 +76,3 @@ Click "**Forgot Password?**"
 
 Provide the SLAC Guest account username, which is the email you used when creating the account, and then click "**Send Email**".
 
-## Resetting Two Factor Authentication
-
-While not officially supported, we may be able to work with SLAC IT to reset your 2FA if you lose access to your authenticator application. Please reach out to #desc-help or lsst-desc-help@slac.stanford.edu if you need help with 2FA.
-
-Once you have received notice that you can reset 2FA, please log into your SLAC Guest account following the [instructions above.](#Logging-into-SLAC-Confluence-with-a-SLAC-Guest-Account)
-
-You will be prompted to set up Two-Factor Authentication (2FA):
-
-<img src="https://github.com/user-attachments/assets/a46d545d-df81-4fea-a0b9-e3ac12bfead1" width=50%>
-
-SLAC recommends Duo Mobile to ensure future compatibility with SLAC requirements for 2FA.  When you are ready with your 2FA app, click Proceed. 
-* The next screen will include a QR code you can scan into your 2FA mobile app. 
-* You will then provide the pass code from your 2FA application, enter it in the text box and click "**Proceed**".
